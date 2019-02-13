@@ -1,16 +1,22 @@
 WIP
 
-# Meeting Notes 1
+# Meeting 1
 
 ## Agenda
 
-1. Get to know each other
-2. Arrange a weekly meeting time/place
-3. Discuss the repository readme part, customize it
-4. Create custom labels for git issues
-5. Create wiki page in the repository
+1. Get to know each team member
+2. Prepare the communication plan
+3. Discuss about the repository readme
+4. Customize issue labels
+5. Create a milestone for the assignment
+6. Create issues and assign the appropriate persons
 
 ## Meeting Details
+
+
+| Time | 17:15 - 18:15 |
+| Location | BM A6 |
+| Note Taker | Metin Dumandağ |
 
 
 ## Attendees
