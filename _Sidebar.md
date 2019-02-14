@@ -1,5 +1,6 @@
 - [Home](https://github.com/bounswe/bounswe2019group11/wiki)
 - [Repository Research](https://github.com/bounswe/bounswe2019group11/wiki/Repository-Research)
+- [Git Research](https://github.com/bounswe/bounswe2019group11/wiki/Git-Research)
 ### Meeting Notes
 - [Meeting #1 - 13.02.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%231---13.02.2019)
 ### Group Members
