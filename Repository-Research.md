@@ -14,3 +14,21 @@
 
 ## [Emoji Scavenger Hunt](https://github.com/google/emoji-scavenger-hunt)
 This is a fun game 😄 developed using TensorFlow.js.
+
+## [Scikit-Learn](https://github.com/scikit-learn/scikit-learn)
+It is a machine learning library for Python.
+### What I like:
+- It is simple, you can build a model in a couple of lines.
+- It is also very efficient for data analysis, model selection, preprocessing, and dimensionality reduction.
+- Built on popular libraries such as NumPy, SciPy, and matplotlib. So it can be used with them and this feature gives us a great opportunity for data visualization, scientific computing such as matrix manipulation and so on.
+- It has very good documentation for beginners.
+
+## [Bootstrap](https://github.com/twbs/bootstrap)
+It is a popular framework for websites.
+### What I like:
+- Easy to use, actually you are just importing classes that come with the framework.In this way, you can easily change the design of the HTML element.
+- It has comprehensive nice documentation with lots of examples and nice images.
+- With this framework, you can create responsive and mobile-oriented websites easily, and nowadays this type of web sites are essential.
+
+## [Not Paid](https://github.com/kleampa/not-paid)
+This funny library designed for clients who didn't pay a developer's money.It changes the opacity of a page until the page completely fades away.
