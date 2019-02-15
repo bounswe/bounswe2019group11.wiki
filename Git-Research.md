@@ -13,3 +13,19 @@ In the **working directory**, there is one version of a project and there is pro
 * Modified: File is changed but not committed yet.
 * Staged: File is selected for the next commit.
 * Committed: File is committed to the repository.
+
+### Git Commands
+`git init` initializes new Git repository.<br/>
+`git add` adds files to Git you want to track.<br/>
+`git clone <url>` gets a copy of the existing repository from the given url. Also, you can give an argument for the new directory name.
+`git status` shows which files are in which states. (modified, staged, unmodified)
+`git add <path>` begins tracking the file or the directory in the given path. Also, you can use the same command to stage file.<br/>
+If you want to ignore some files(don't want to automatically add to Git or don't want to see untracked file warning), you can create a file named `.gitignore` and write the names of the files you want to ignore.<br/>
+`git diff` shows the difference between staged area and working directory.<br/>
+`git diff --staged` shows difference between staged area and last commit.<br/>
+`git commit` commits the staging area. If you don't stage a file, after a commit, the file is still in the working directory as before.<br/>
+`git commit -a` skips the staging area and commits all the tracked files.<br/>
+`git rm <filename>` removes the file from the working directory and also from the index of Git.(means that you will not track the file and not get the untracked file warning.)<br/>
+`git rm --cached <filename>` removes the file from Git, but the file is still in your working directory.<br/>
+`git mv <old path or old name> <new path or new name>` renames or moves the file.
+
