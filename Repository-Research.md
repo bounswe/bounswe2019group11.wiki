@@ -50,3 +50,19 @@ MuseScore is also about music, which I had been using.
 - It has many packages which are useful.
 
 written by Burak Enes Çakıcı
+
+## [TypeScript](https://github.com/Microsoft/TypeScript)
+TypeScript is a syntactical superset of Javascript that allow you to add optional static typing capabilities to the language.
+
+### What I like:
+- I really liked the idea. It is fast and easy to write code in dynamically-typed languages, but when bugs happen, this feature makes these languages a nightmare to debug. It is good to see some effort is put it into this issue.
+- README is simple and delivers the point. It contains information about what it is, how to install it, how to use it, how to test it and how to contribute to the project.
+- Their wiki is well organized. It has many links to the documentation and tutorials about the project 
+- They are actively using milestones and projects and it seems that issue tracking and planning is much more easier with that approach. Probably, we should follow the same path too.
+
+## [git-history](https://github.com/pomber/git-history)
+With this tool, you can quickly browse history of any Github file and see the changes using a slider.
+
+### What I like:
+- I liked the GIF on top of the README file. It allows you to quickly understand what this tool does. I think, we should do the same. A README full of text isn't that appealing.
+- They added some checks to the pull requests which automatically eliminates the requests that does not follow the rules or changes that make the tests fail. We should set some standards and follow them too when we start developing the project. Some linters may be helpful for that.
