@@ -32,3 +32,12 @@ It is a popular framework for websites.
 
 ## [Not Paid](https://github.com/kleampa/not-paid)
 This funny library designed for clients who didn't pay a developer's money.It changes the opacity of a page until the page completely fades away.
+
+## [beets](https://github.com/beetbox/beets)
+Beets is a media library management system for people who are obsessed with how their music library looks like. 
+### What I like:
+- It  allows you to fill in the missing metadata of your archieve, finds duplicate songs or incomplete albums and much more.
+- It is well documented.
+- It seems easy to use.
+
+written by Burak Enes Çakıcı
