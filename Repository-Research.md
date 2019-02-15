@@ -41,3 +41,12 @@ Beets is a media library management system for people who are obsessed with how 
 - It seems easy to use.
 
 written by Burak Enes Çakıcı
+
+## [MuseScore](https://github.com/musescore/MuseScore)
+MuseScore is also about music, which I had been using.
+### What I like:
+- It provides you a platform to write notes easily.
+- It also plays the music.
+- It has many packages which are useful.
+
+written by Burak Enes Çakıcı
