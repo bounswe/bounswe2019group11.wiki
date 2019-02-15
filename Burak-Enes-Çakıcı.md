@@ -1,5 +1,9 @@
 I'm Enes and I'm a senior CMPE student.
 
+### Software Skills:
+
+* C/C++, Python
+
 ### Contact Info:
 
 * benescakici@gmail.com
