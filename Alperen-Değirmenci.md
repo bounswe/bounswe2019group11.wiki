@@ -1,4 +1,4 @@
-Hi, it is Alperen and I'm a computer engineering student at Boğaziçi University.
+Hi, it's Alperen and I'm a computer engineering student at Boğaziçi University.
 
 I'm still a fan of FPS games.
 
