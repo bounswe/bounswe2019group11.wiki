@@ -10,3 +10,4 @@
 - [Burak Enes Çakıcı](https://github.com/bounswe/bounswe2019group11/wiki/Burak-Enes-Çakıcı)
 - [Metin Dumandağ](https://github.com/bounswe/bounswe2019group11/wiki/Metin-Dumanda%C4%9F)
 - [Alperen Değirmenci](https://github.com/bounswe/bounswe2019group11/wiki/Alperen-De%C4%9Firmenci)
+- [Doğa Yüksel](https://github.com/bounswe/bounswe2019group11/wiki/Do%C4%9Fa-Y%C3%BCksel)
