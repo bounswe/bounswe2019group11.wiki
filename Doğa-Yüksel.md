@@ -1,5 +1,7 @@
 # Doğa Yüksel
-[Here is my Github profile](htpps://github.com/MirageOwl)
+
+Here is my Github profile: [/MirageOwl](https://github.com/MirageOwl)
+
 ## Introductions
 Hello everyone~
 
