@@ -15,17 +15,42 @@ In the **working directory**, there is one version of a project and there is pro
 * Committed: File is committed to the repository.
 
 ### Git Commands
-`git init` initializes new Git repository.<br/>
-`git add` adds files to Git you want to track.<br/>
+`git init` initializes new Git repository.
+
+`git add` adds files to Git you want to track.
+
 `git clone <url>` gets a copy of the existing repository from the given url. Also, you can give an argument for the new directory name.
+
 `git status` shows which files are in which states. (modified, staged, unmodified)
-`git add <path>` begins tracking the file or the directory in the given path. Also, you can use the same command to stage file.<br/>
-If you want to ignore some files(don't want to automatically add to Git or don't want to see untracked file warning), you can create a file named `.gitignore` and write the names of the files you want to ignore.<br/>
-`git diff` shows the difference between staged area and working directory.<br/>
-`git diff --staged` shows difference between staged area and last commit.<br/>
-`git commit` commits the staging area. If you don't stage a file, after a commit, the file is still in the working directory as before.<br/>
-`git commit -a` skips the staging area and commits all the tracked files.<br/>
-`git rm <filename>` removes the file from the working directory and also from the index of Git.(means that you will not track the file and not get the untracked file warning.)<br/>
-`git rm --cached <filename>` removes the file from Git, but the file is still in your working directory.<br/>
+
+`git add <path>` begins tracking the file or the directory in the given path. Also, you can use the same command to stage file.
+
+If you want to ignore some files(don't want to automatically add to Git or don't want to see untracked file warning), you can create a file named `.gitignore` and write the names of the files you want to ignore.
+
+`git diff` shows the difference between staged area and working directory.
+
+`git diff --staged` shows difference between staged area and last commit.
+
+`git commit` commits the staging area. If you don't stage a file, after a commit, the file is still in the working directory as before.
+
+`git commit -a` skips the staging area and commits all the tracked files.
+
+`git rm <filename>` removes the file from the working directory and also from the index of Git.(means that you will not track the file and not get the untracked file warning.)
+
+`git rm --cached <filename>` removes the file from Git, but the file is still in your working directory.
+
 `git mv <old path or old name> <new path or new name>` renames or moves the file.
 
+While having a remote repository is not required, it is useful if you want your code to be accessible by various different computers. Following commands are related to working with a remote repository.
+
+`git push <remote name> <branch name>` uploads the commits to a branch on the remote repository. Ussually done after a commit or several commits.
+
+`git push` uploads the commits to the previously specified remote repository and the currently checked out branch.
+
+`git fetch` downloads the changes from a remote repository without applying them.
+
+`git merge` Ussually follows a `git fetch` to apply the changes to the working directory.
+
+`git merge <branch name>` Merges the currently checked out branch with the specified branch and makes a merge commit. You may need to resolve merge conflicts before finishing the merge commit.
+
+`git pull` Basically a `git fetch` followed by a `git merge`. It downloads the changes from a remote repository and applies the chnages. Be careful as this may result in merge conflicts.
