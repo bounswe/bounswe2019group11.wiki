@@ -9,3 +9,4 @@
 - [Hasan Yaman](https://github.com/bounswe/bounswe2019group11/wiki/Hasan-Yaman)
 - [Burak Enes Çakıcı](https://github.com/bounswe/bounswe2019group11/wiki/Burak-Enes-Çakıcı)
 - [Metin Dumandağ](https://github.com/bounswe/bounswe2019group11/wiki/Metin-Dumanda%C4%9F)
+- [Alperen Değirmenci](https://github.com/bounswe/bounswe2019group11/wiki/Alperen-De%C4%9Firmenci)
