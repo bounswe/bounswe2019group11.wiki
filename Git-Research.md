@@ -43,6 +43,7 @@ If you want to ignore some files(don't want to automatically add to Git or don't
 
 `git mv <old path or old name> <new path or new name>` renames or moves the file.
 
+### Working With A Remote Repository
 While having a remote repository is not required, it is useful if you want your code to be accessible by various different computers. This allows multiple coders to work easily together without the need for a secondary communication channel. Following commands are related to working with a remote repository:
 
 `git push <remote name> <branch name>` uploads the commits to a branch on the remote repository. Ussually done after a commit or several commits.
