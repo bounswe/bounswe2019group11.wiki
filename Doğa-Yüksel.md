@@ -21,3 +21,7 @@ coming here to study Computer Engineering. However after I started studying here
 While my main focus has always been on developing desktop apps because games ussually are desktop apps, I also learned how to write a web app; back-end, front-end, full-stack, whatever.
 
 I hope I will contribute to my team with my passion for learning and explaining new things and my experience in web development.
+
+## How do I contact you?
+- Formally by Gmail: ydoga123@gmail.com
+- Informally you can find me around Twitter: [@mirageowl](https://twitter.com/@mirageowl)
