@@ -24,4 +24,5 @@ I hope I will contribute to my team with my passion for learning and explaining 
 
 ## How do I contact you?
 - Formally by Gmail: ydoga123@gmail.com
+- or more formally by: [LinkedIn](https://www.linkedin.com/in/do%C4%9Fa-y%C3%BCksel-8b201717a/)
 - Informally you can find me around Twitter: [@mirageowl](https://twitter.com/@mirageowl)
