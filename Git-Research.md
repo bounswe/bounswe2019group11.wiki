@@ -59,6 +59,8 @@ In order to identify branches, tags -or pointers- are used. The main branch is c
 
 `git merge <anotherbranch>` merges "anotherbranch" and the master branch and creates a node -if needed- that is a child of both.
 
+`git mergetool` Merging can be problematic in conmplex trees. Mergetool helps the coder to see the problem in the merging and act accordingly.
+
 ### Working With A Remote Repository
 While having a remote repository is not required, it is useful if you want your code to be accessible by various different computers. This allows multiple coders to work easily together without the need for a secondary communication channel. Following commands are related to working with a remote repository:
 
