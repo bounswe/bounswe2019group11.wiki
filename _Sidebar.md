@@ -13,3 +13,4 @@
 - [Doğa Yüksel](https://github.com/bounswe/bounswe2019group11/wiki/Do%C4%9Fa-Y%C3%BCksel)
 - [Bekir Yıldırım](https://github.com/bounswe/bounswe2019group11/wiki/Bekir-Y%C4%B1ld%C4%B1r%C4%B1m)
 - [İbrahim Kamacı](https://github.com/bounswe/bounswe2019group11/wiki/%C4%B0brahim-Kamac%C4%B1)
+- [Cumhur Kılıç](https://github.com/bounswe/bounswe2019group11/wiki/Cumhur-K%C4%B1l%C4%B1%C3%A7)
