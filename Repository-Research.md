@@ -79,3 +79,9 @@ This model detects humans and their poses in a given image. It first detects the
 - Might be really useful in online clothing shopping.
 - Might as well be useful in autonomous cars. 
 - Readme part is really explanatory and gives a nice example image.
+
+## [Like-My-GF](https://github.com/cyandterry/Like-My-GF)
+This is a tool that can be used to like every post shared by your girl/boy-friend on Instagram.
+- Might be really useful in real life.
+- If you don't have enough time for social media but need to be present there, use this.
+- Easy to use.
