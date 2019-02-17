@@ -85,3 +85,11 @@ This is a tool that can be used to like every post shared by your girl/boy-frien
 - Might be really useful in real life.
 - If you don't have enough time for social media but need to be present there, use this.
 - Easy to use.
+
+## [Morgan](https://github.com/expressjs/morgan)
+At server side, logging what's going on is difficult because there are lots of endpoints and structures of them are some times similar. Morgan is HTTP request logger middleware for node.js.
+
+### What I like:
+- In readme section, features were clearly explained step by step. It was really helpful for me.
+- In project codes, they created test directory. User can test the logging middleware. Doing such tests helps user to understand the middleware properly and to learn use cases of such middleware.
+- I needed a logging middleware actually that's why I liked this repo :) 
