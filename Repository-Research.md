@@ -93,3 +93,11 @@ At server side, logging what's going on is difficult because there are lots of e
 - In readme section, features were clearly explained step by step. It was really helpful for me.
 - In project codes, they created test directory. User can test the logging middleware. Doing such tests helps user to understand the middleware properly and to learn use cases of such middleware.
 - I needed a logging middleware actually that's why I liked this repo :) 
+
+## [Uppy](https://github.com/google-research/uppy)
+### What I like:
+- Has a tidy and to-the-point readme.
+- Tables and lists are used, for transferring information in a more understandable way.
+- Illustrations are used.
+- Has active issues, _but_ they can be tagged better.
+
