@@ -73,3 +73,9 @@ This sample shows how to implement two-way text chat over Bluetooth between two 
 ### What I like:
 - README is useful and easy to understand. This file contains information about what it is, how to use it and also is well-organized since gives us sample demonstrates.
 - Given apps which require to download the program and screen shots allow us to use the program more comfortable and show how the interface will be.
+
+## [MAX-Human-Pose-Estimator](https://github.com/IBM/MAX-Human-Pose-Estimator)
+This model detects humans and their poses in a given image. It first detects the humans in the image then the body parts.
+- Might be really useful in online clothing shopping.
+- Might as well be useful in autonomous cars. 
+- Readme part is really explanatory and gives a nice example image.
