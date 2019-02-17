@@ -101,3 +101,8 @@ At server side, logging what's going on is difficult because there are lots of e
 - Illustrations are used.
 - Has active issues, _but_ they can be tagged better.
 
+## [Godot](https://github.com/godotengine/godot)
+### What I like:
+- Short readme that explains Godot well.
+- A lot of well-tagged issues that make the community-developed game engine alive.
+- Readme makes references to other documents for the ones that are interested.
