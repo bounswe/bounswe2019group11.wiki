@@ -43,6 +43,14 @@ If you want to ignore some files(don't want to automatically add to Git or don't
 
 `git mv <old path or old name> <new path or new name>` renames or moves the file.
 
+###Branching
+
+In every project, there is a main pathway for all contributors along with multiple side versions, features, tests and trials. In version control systems creating a side path may - branching- be not that easy but Git in particular has a very fast and lightweight design that makes branching an instanteneous operation. 
+
+Every version that is created -and committed- in Git becomes a node in the acyclic undirected tree the vcs wanders about. Although the graph has a master branch that indicates the main pathway of the different versions, it is possible to create different branches and merge them when needed. 
+
+No operation in Git can alter a previously created node since the graph builds up on parent nodes and have unique IDs that depend on the parent. So changing the source code and committing it basically extends the tree further by new nodes. Merging branches, in the other hand, can form nodes that have multiple parents therefore decreases the number of branches by combining 2 different pathways. 
+
 ### Working With A Remote Repository
 While having a remote repository is not required, it is useful if you want your code to be accessible by various different computers. This allows multiple coders to work easily together without the need for a secondary communication channel. Following commands are related to working with a remote repository:
 
