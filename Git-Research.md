@@ -11,7 +11,7 @@ Basically, there are 3 sections in Git:
 * Staging Area
 * Repository(.git directory)
 
-In the **working directory**, there is one version of a project and there is probably development in progress. **Staging area** contains changes you want to be part of your next commit. So, it is just information about what will go into your next commit. The **git repositor**y contains history and metadata of the project. In the same manner, there are 3 stages of files:
+In the **working directory**, there is one version of a project and there is probably development in progress. **Staging area** contains changes you want to be part of your next commit. So, it is just information about what will go into your next commit. The **git repository** contains history and metadata of the project. In the same manner, there are 3 stages of files:
 * Modified: File is changed but not committed yet.
 * Staged: File is selected for the next commit.
 * Committed: File is committed to the repository.
@@ -45,23 +45,31 @@ If you want to ignore some files(don't want to automatically add to Git or don't
 
 ### Branching
 
-In every project, there is a main pathway for all contributors along with multiple side versions, features, tests and trials. In version control systems creating a side path may - branching- be not that easy but Git in particular has a very fast and lightweight design that makes branching an instanteneous operation. 
+In every project, there is the main pathway for all contributors along with multiple side versions, features, tests, and trials. In version control systems creating a side path may - branching- be not that easy but Git, in particular, has a very fast and lightweight design that makes branching an instantaneous operation. 
 
-Every version that is created -and committed- in Git becomes a node in the acyclic undirected tree the vcs wanders about. Although the graph has a master branch that indicates the main pathway of the different versions, it is possible to create different branches and merge them when needed. 
+Every version that is created -and committed- in Git becomes a node in the acyclic undirected tree the VCS wanders about. Although the graph has a master branch that indicates the main pathway of the different versions, it is possible to create different branches and merge them when needed. 
 
-No operation in Git can alter a previously created node since the graph builds up on parent nodes and have unique IDs that depend on the parent. So changing the source code and committing it basically extends the tree further by new nodes. Merging branches, in the other hand, can form nodes that have multiple parents therefore decreases the number of branches by combining 2 different pathways. 
+No operation in Git can alter a previously created node since the graph builds up on parent nodes and have unique IDs that depend on the parent. So changing the source code and committing it basically extends the tree further by new nodes. Merging branches, on the other hand, can form nodes that have multiple parents, therefore, decreases the number of branches by combining 2 different pathways. 
+
+In order to identify branches, tags -or pointers- are used. The main branch is called _master_ but additional branches can be named by the coder. These pointers are used to change from branch to branch and operate on them. There is also a _head_ pointer which points to the current node.
+
+`git branch <branchname>` creates a pointer called "branchname" that points to the current node, head.
+
+`git checkout <anotherbranch>` changes the head pointer from its current node to "anotherbranch"s last node so we can continue branching or developing from different nodes.
+
+`git merge <anotherbranch>` merges "anotherbranch" and the master branch and creates a node -if needed- that is a child of both.
 
 ### Working With A Remote Repository
 While having a remote repository is not required, it is useful if you want your code to be accessible by various different computers. This allows multiple coders to work easily together without the need for a secondary communication channel. Following commands are related to working with a remote repository:
 
-`git push <remote name> <branch name>` uploads the commits to a branch on the remote repository. Ussually done after a commit or several commits.
+`git push <remote name> <branch name>` uploads the commits to a branch on the remote repository. Usually done after a commit or several commits.
 
 `git push` uploads the commits to the previously specified remote repository and the currently checked out branch.
 
 `git fetch` downloads the changes from a remote repository without applying them.
 
-`git merge` Ussually follows a `git fetch` to apply the changes to the working directory.
+`git merge` Usually follows a `git fetch` to apply the changes to the working directory.
 
 `git merge <branch name>` Merges the currently checked out branch with the specified branch and makes a merge commit. You may need to resolve merge conflicts before finishing the merge commit.
 
-`git pull` Basically a `git fetch` followed by a `git merge`. It downloads the changes from a remote repository and applies the chnages. Be careful as this may result in merge conflicts.
+`git pull` Basically a `git fetch` followed by a `git merge`. It downloads the changes from a remote repository and applies the changes. Be careful as this may result in merge conflicts.
