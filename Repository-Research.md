@@ -66,3 +66,10 @@ With this tool, you can quickly browse history of any Github file and see the ch
 ### What I like:
 - I liked the GIF on top of the README file. It allows you to quickly understand what this tool does. I think, we should do the same. A README full of text isn't that appealing.
 - They added some checks to the pull requests which automatically eliminates the requests that does not follow the rules or changes that make the tests fail. We should set some standards and follow them too when we start developing the project. Some linters may be helpful for that.
+
+## [android-BluetoothChat](https://github.com/googlesamples/android-BluetoothChat)
+This sample shows how to implement two-way text chat over Bluetooth between two Android devices, using all the fundamental Bluetooth API capabilities.
+
+### What I like:
+- README is useful and easy to understand. This file contains information about what it is, how to use it and also is well-organized since gives us sample demonstrates.
+- Given apps which require to download the program and screen shots allow us to use the program more comfortable and show how the interface will be.
