@@ -106,3 +106,19 @@ At server side, logging what's going on is difficult because there are lots of e
 - Short readme that explains Godot well.
 - A lot of well-tagged issues that make the community-developed game engine alive.
 - Readme makes references to other documents for the ones that are interested.
+
+## [Ruby Warrior](https://github.com/ryanb/ruby-warrior)
+Ruby Warrior is a game designed to learn ruby programming language as you define the behaviour of the player by writing code inside the Player class.
+### What I like:
+- Very nice idea and a fun way to learn
+- Readme is really well written as it explains different concepts in ruby language using game mechanics.
+- Healthy repository with a bunch of issues and pull requests.
+- The wiki has examples of people's codes and the score that shows how well that code performs in the game.
+
+## [Haml](https://github.com/haml/haml)
+Haml is an HTML markup language that is easy and very fast to use and make web pages with. It is a ruby gem and has support for many ruby web frameworks. 
+### What I like:
+- Its almost too easy to use
+- They look SO MUCH better than traditional HTML template tools that still keep HTML bracket syntax, instead going for a much cleaner syntax
+- The readme provides information about Haml as well as the team behind developing it at a quick glance
+- Relevant issues tagged to stand out
