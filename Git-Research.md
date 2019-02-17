@@ -43,7 +43,7 @@ If you want to ignore some files(don't want to automatically add to Git or don't
 
 `git mv <old path or old name> <new path or new name>` renames or moves the file.
 
-###Branching
+### Branching
 
 In every project, there is a main pathway for all contributors along with multiple side versions, features, tests and trials. In version control systems creating a side path may - branching- be not that easy but Git in particular has a very fast and lightweight design that makes branching an instanteneous operation. 
 
