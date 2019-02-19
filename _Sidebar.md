@@ -3,6 +3,7 @@
 - [Git Research](https://github.com/bounswe/bounswe2019group11/wiki/Git-Research) 
 - [Communication Plan](https://github.com/bounswe/bounswe2019group11/wiki/Communication-Plan)
 ### Meeting Notes
+- [Meeting #2 - 21.02.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%232-21.02.2019)
 - [Meeting #1 - 13.02.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%231---13.02.2019)
 ### Group Members
 - [Aysu Sayın](https://github.com/bounswe/bounswe2019group11/wiki/Aysu-Say%C4%B1n)
@@ -15,3 +16,5 @@
 - [İbrahim Kamacı](https://github.com/bounswe/bounswe2019group11/wiki/%C4%B0brahim-Kamac%C4%B1)
 - [Cumhur Kılıç](https://github.com/bounswe/bounswe2019group11/wiki/Cumhur-K%C4%B1l%C4%B1%C3%A7)
 - [Alkım Ece Toprak](https://github.com/bounswe/bounswe2019group11/wiki/Alk%C4%B1m-Ece-Toprak)
+### Templates
+- [Meeting Notes Template](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-Notes-Template)
