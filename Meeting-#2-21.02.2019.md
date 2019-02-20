@@ -2,10 +2,11 @@
 
 ## Agenda
 
-1. A quick review of last week's issues.
-2. Discuss the project to make sure that everyone shares the same understanding.
-3. Determine how we will prepare questions for the customer.
-4. Determine how to initiate a communication with the customer.
+1. Meeting our new group member 
+2. A quick review of last week's issues.
+3. Discuss the project to make sure that everyone shares the same understanding.
+4. Determine how we will prepare questions for the customer.
+5. Determine how to initiate a communication with the customer.
 
 ## Details
 
