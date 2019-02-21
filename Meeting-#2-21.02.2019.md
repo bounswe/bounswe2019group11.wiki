@@ -14,9 +14,9 @@
 |||
 |-|-|
 |**Date**|21.02.2019|
-|**Time**|...|
-|**Location**|...|
-|**Note Taker**|...|
+|**Time**|15.15|
+|**Location**|BM A5|
+|**Note Taker**|Alperen Değirmenci|
 
 ## Attendees
 
