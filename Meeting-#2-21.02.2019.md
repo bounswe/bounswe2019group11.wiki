@@ -7,6 +7,7 @@
 3. Discuss the project to make sure that everyone shares the same understanding.
 4. Determine how we will prepare questions for the customer.
 5. Determine how to initiate a communication with the customer.
+6. Determine how to document the requirements
 
 ## Details
 
