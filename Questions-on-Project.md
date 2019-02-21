@@ -1,4 +1,4 @@
-# Questions from Meeting 2d
+# Questions from Meeting 2
 1. Who will make the predictions stated on paragraph 1?  
 2. How will be the location, will it be a coordinate or detailed info to the door number? 
 3. What are trader’s necessary information while signing up? Will it be the same as basic user? 
