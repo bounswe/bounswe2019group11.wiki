@@ -17,5 +17,6 @@
 - [İbrahim Kamacı](https://github.com/bounswe/bounswe2019group11/wiki/%C4%B0brahim-Kamac%C4%B1)
 - [Cumhur Kılıç](https://github.com/bounswe/bounswe2019group11/wiki/Cumhur-K%C4%B1l%C4%B1%C3%A7)
 - [Alkım Ece Toprak](https://github.com/bounswe/bounswe2019group11/wiki/Alk%C4%B1m-Ece-Toprak)
+- [Semih Akgül](https://github.com/bounswe/bounswe2019group11/wiki/Semih-Akg%C3%BCl)
 ### Templates
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-Notes-Template)
