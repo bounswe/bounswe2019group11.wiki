@@ -1,0 +1,29 @@
+# Requirements
+
+## 1. Functional Reuqirements
+
+### 1.1 User Requirements
+
+#### 1.1.1 General Requirements
+
+- Users shall sign up to the platform providing necessary information, i.e. name, surname, e-mail address and location.
+- Users shall provide their location information via Google Maps.
+- Users shall validate their e-mail addresses.
+- Users shall have a **Profit/Loss** section which is private to the user.
+
+##### 1.1.1.1 Basic Users
+
+- Basic users shall see their profit/loss amount in terms of the currency they choose by manually entering their investments.
+
+#### 1.1.1.2 Traders
+
+- Traders are required to provide also an ID number and an IBAN while signing up.
+- Traders shall see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
+- Traders will be able to trade equipments.
+- Traders shall have a **My Investments** section.
+
+### 1.1.2 Guest Requirements
+
+- Non of the above requirements apply.
+- Guests are restricted to view the prices of a trading equipment and user comments on trading equipments.
+
