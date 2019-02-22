@@ -2,4 +2,4 @@ My name is Semih Akgül. I am  Computer Engineering student at Bogazici Universi
 
 #You can contact me via :  
 
-* [e-Mail](semih.akgl96@gmail.com)
+* [Email](semih.akgl96@gmail.com)
