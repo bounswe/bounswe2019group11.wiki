@@ -2,6 +2,8 @@
 - [Repository Research](https://github.com/bounswe/bounswe2019group11/wiki/Repository-Research)
 - [Git Research](https://github.com/bounswe/bounswe2019group11/wiki/Git-Research) 
 - [Communication Plan](https://github.com/bounswe/bounswe2019group11/wiki/Communication-Plan)
+## Traders Platform
+- [Requirements](https://github.com/bounswe/bounswe2019group11/wiki/Project-Requirements)
 - [Questions on Project](https://github.com/bounswe/bounswe2019group11/wiki/Questions-on-Project) 
 ### Meeting Notes
 - [Meeting #2 - 21.02.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%232-21.02.2019)
