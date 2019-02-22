@@ -25,6 +25,7 @@
 8. Hasan Yaman
 9. İbrahim Kamacı
 10. Metin Dumandağ
+11. Semih Akgül
 
 ## Meeting Notes
 
