@@ -11,6 +11,8 @@
 - Users shall validate their e-mail addresses.
 - Users shall have a **Profit/Loss** section which is private to the user.
 - Users shall follow and trade equipments such as indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies.
+- Users shall share their portfolios in their profile page and follow other the shared portfolio. 
+- Users shall rename their portfolios. 
 
 ##### 1.1.1.1 Basic Users
 
