@@ -10,6 +10,7 @@
 - Users shall provide their location information via Google Maps.
 - Users shall validate their e-mail addresses.
 - Users shall have a **Profit/Loss** section which is private to the user.
+- Users shall follow and trade equipments such as indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies.
 
 ##### 1.1.1.1 Basic Users
 
