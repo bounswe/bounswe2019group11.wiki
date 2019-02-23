@@ -1,4 +1,22 @@
 # Requirements
+## Glossary
+**Article:** A piece of writing on a specific subject on the traders platform that users write.
+
+**Basic user:** A person who is registered to the system and can access the basic functionalities.
+
+**Event:** An economic event that is significant.
+
+**Investment:** Trading equipment that the users have.
+
+**Guest:** A person who is not signed-in.
+
+**Portfolio:** A collection of trading equipment that user puts together to follow.
+
+**System :** The entire application with every feature, for both web and Android.
+
+**Trader:** A person who is register to the system and can access all functionalities.
+
+**Trading equipment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies.
 
 ## 1. Functional Requirements
 
@@ -39,7 +57,7 @@
 #### 1.2.1 Trading Requirements
 
 - Traders shall be able to trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
-- Traders shall be able to comment on trading equipments.
+- Traders shall be able to comment on trading equipment.
 
 #### 1.2.2 Article Requirements
 
@@ -49,21 +67,21 @@
 
 #### 1.2.3 Alert Requirements
 
-- Users shall be able to set alerts for trading equipments.
-- System shall be able to notify the users in accordonce to their alerts.
+- Users shall be able to set alerts for trading equipment.
+- System shall be able to notify the users in accordance to their alerts.
 
 #### 1.2.4 Prediction Requirements
 
-- System shall be able to make predictions about the trading equipments.
-- Users shall be able to make predictions about the trading equipments
+- System shall be able to make predictions about the trading equipment.
+- Users shall be able to make predictions about the trading equipment
 
 #### 1.2.5 Searching Requirements
 
 - Users shall be able to search other users.
-- Users shall be able to search trading equipments.
-- System shall consider all the information available in user profiles and trading equipments.
+- Users shall be able to search trading equipment.
+- System shall consider all the information available in user profiles and trading equipment.
 - Users shall be able to search other users by location.
-- System shall allow semantic search. System shall also display the users, trading equipments and articles that have semantic relationship with the searching tags in the search results.
+- System shall allow semantic search. System shall also display the users, trading equipment and articles that have semantic relationship with the searching tags in the search results.
 
 ### 1.3 Trade Equipment Requirements
 - Trade equipment shall be indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
