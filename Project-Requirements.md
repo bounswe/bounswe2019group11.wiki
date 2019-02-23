@@ -1,6 +1,6 @@
 # Requirements
 
-## 1. Functional Reuqirements
+## 1. Functional Requirements
 
 ### 1.1 User Requirements
 
@@ -26,4 +26,24 @@
 
 - Non of the above requirements apply.
 - Guests are restricted to view the prices of a trading equipment and user comments on trading equipments.
+
+### 1.2 System Requirements
+
+### 1.3 Trade Equipment Requirements
+- Trade equipment shall be indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
+- Trade equipment should have some functionalities such as the previous close, the percentage change with the previous close, amount change with the previous close, day’s range, and moving averages.
+
+### 1.4 Events Requirements
+- Events shall have different significance levels. (e.g., one star, two stars, three stars)
+- Events should be filtered by significance levels and country base.
+
+### 1.5 Investments Requirements
+- Investments should be any trading equipment.
+- Investments should be private.
+- Investments should contain some functionalities such as buy/sell order for a specified rate, set a stop/loss limit.
+
+### 1.6 Recommendation Requirements
+- Recommendation should recommend articles or trading equipment to the users based on their histories
+
+## 2. Nonfunctional Requirements
 
