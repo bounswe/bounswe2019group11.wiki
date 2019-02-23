@@ -36,6 +36,35 @@
 
 ### 1.2 System Requirements
 
+#### 1.2.1 Trading Requirements
+
+- Traders shall be able to trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
+- Traders shall be able to comment on trading equipments.
+
+#### 1.2.2 Article Requirements
+
+- Users shall be able to share their ideas as articles.
+- Users shall be able to comment on the articles.
+- Users shall be able to rate the articles.
+
+#### 1.2.3 Alert Requirements
+
+- Users shall be able to set alerts for trading equipments.
+- System shall be able to notify the users in accordonce to their alerts.
+
+#### 1.2.4 Prediction Requirements
+
+- System shall be able to make predictions about the trading equipments.
+- Users shall be able to make predictions about the trading equipments
+
+#### 1.2.5 Searching Requirements
+
+- Users shall be able to search other users.
+- Users shall be able to search trading equipments.
+- System shall consider all the information available in user profiles and trading equipments.
+- Users shall be able to search other users by location.
+- System shall allow semantic search. System shall also display the users, trading equipments and articles that have semantic relationship with the searching tags in the search results.
+
 ### 1.3 Trade Equipment Requirements
 - Trade equipment shall be indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
 - Trade equipment should have some functionalities such as the previous close, the percentage change with the previous close, amount change with the previous close, day’s range, and moving averages.
