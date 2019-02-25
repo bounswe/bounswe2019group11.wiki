@@ -10,13 +10,29 @@
 
 **Guest:** A person who is not signed-in.
 
+**Moving average:** a succession of averages derived from successive segments of a series of values.
+
 **Portfolio:** A collection of trading equipment that user puts together to follow.
+
+**Prediction Success Rate:** The ratio of prediction success that can be seen in the user profile.
+
+**Profit/Loss:** the difference between the amount earned and the amount spent in buying, operating, or producing any trading equipment.
+
+**Semantic search*:* A data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
+
+**Sign up:** the action of enrolling for the system.
 
 **System :** The entire application with every feature, for both web and Android.
 
 **Trader:** A person who is register to the system and can access all functionalities.
 
 **Trading equipment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies.
+
+**Trader platform:** Software provided by a stock broker in order to buy and sell shares in the stock market.
+
+**Username:**  A unique name of identification used by a registered user.
+
+
 
 ## 1. Functional Requirements
 
