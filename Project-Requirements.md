@@ -4,6 +4,8 @@
 
 **Basic user:** A person who is registered to the system and can access the basic functionalities.
 
+**Buy Order:** An order to a broker to purchase a specific quantity of a trading equipment in specific price.
+
 **Event:** An economic event that is significant.
 
 **Investment:** Trading equipment that the users have.
@@ -17,6 +19,8 @@
 **Prediction Success Rate:** The ratio of prediction success that can be seen in the user profile.
 
 **Profit/Loss:** the difference between the amount earned and the amount spent in buying, operating, or producing any trading equipment.
+
+**Recommendation System:** An information filtering system that uses a collaborative filtering to present information on items and products that are likely to be of interest to the user.
 
 **Semantic search:** A data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
 
