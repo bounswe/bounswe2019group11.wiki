@@ -18,7 +18,7 @@
 
 **Profit/Loss:** the difference between the amount earned and the amount spent in buying, operating, or producing any trading equipment.
 
-**Semantic search*:* A data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
+**Semantic search:** A data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
 
 **Sign up:** the action of enrolling for the system.
 
