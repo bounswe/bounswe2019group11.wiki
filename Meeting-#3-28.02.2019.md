@@ -3,9 +3,10 @@
 ## Agenda
 
 1. The retrospective of the last week.
-2. Review and fix of feedback for assignment 1 and 2.
-3. Determine how we will prepare scenarios.
-4. Determine how we will prepare mockups.
+2. Review of feedback for assignment 1 and 2.
+3. Determine how we will reorganize the requirements according to given feedback.
+4. Determine how we will prepare scenarios.
+5. Determine how we will prepare mockups.
 
 ## Details
 
