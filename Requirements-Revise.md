@@ -123,9 +123,9 @@
 
 ### 2.1 Accessibility and Availability
 
-#### 2.1.1 The system should work on any web browsers.
+#### 2.1.1 The system should work on any web browsers. [Browsers](https://www.sitepoint.com/browsers-website-support/)
 #### 2.1.2 The system should be available %99 of the time.
-#### 2.1.3 If a failure happens, system should be back up within 2 hours.
+#### 2.1.3 If a failure happens, system should be back up within 2 hours.[Web Disaster Recovery Plan](https://siftware.com/web-application-disaster-recovery/)
 #### 2.1.4 The application shall be provided for both web and mobile platforms.
 
 ### 2.2 Performance and Response Time
@@ -137,12 +137,12 @@
 
 #### 2.3.1 The system should use https, so that the traffic between browser (or app) and the web server is encrypted.
 #### 2.3.2 The system shall resist to unauthorized attempts at usage 
-#### 2.3.3 System should deny requests if excessive amount of requests has been made.
-#### 2.3.4 All passwords stored in the database must be hashed and encrypted.
+#### 2.3.3 System should deny requests if excessive amount of requests has been made.[Rate Limit](https://www.keycdn.com/support/rate-limiting)
+#### 2.3.4 All passwords stored in the database must be hashed and encrypted.[SHA-256](https://nodejs.org/api/crypto.html) [bcrypt.js](https://www.npmjs.com/package/bcryptjs)
 #### 2.3.5 The system shall check that an authorization bearer token is present and correctly formed
 
 ### 2.4 Annotations
-#### 2.4.1 The platform should support W3C Web Annotation Data Model  
+#### 2.4.1 The platform shall support W3C Web Annotation Data Model  
 #### 2.4.2 Web Annotation Protocol shall be followed to store annotations.
 
 ### 2.5 Portability
