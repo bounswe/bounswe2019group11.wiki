@@ -123,32 +123,32 @@
 
 ### 2.1 Accessibility and Availability
 
-####2.1.1 The system should work on any web browsers.
-####2.1.2 The system should be available %99 of the time.
-####2.1.3 If a failure happens, system should be back up within 2 hours.
-####2.1.4 The application shall be provided for both web and mobile platforms.
+#### 2.1.1 The system should work on any web browsers.
+#### 2.1.2 The system should be available %99 of the time.
+#### 2.1.3 If a failure happens, system should be back up within 2 hours.
+#### 2.1.4 The application shall be provided for both web and mobile platforms.
 
 ### 2.2 Performance and Response Time
 
-####2.2.1 The system shall work with up to a thousand HTTPS requests without crashing.
-####2.2.2 The system shall respond to all search requests in 2 seconds.
+#### 2.2.1 The system shall work with up to a thousand HTTPS requests without crashing.
+#### 2.2.2 The system shall respond to all search requests in 2 seconds.
 
 ### 2.3 Security
 
-####2.3.1 The system should use https, so that the traffic between browser (or app) and the web server is encrypted.
-####2.3.2 The system shall resist to unauthorized attempts at usage 
-####2.3.3 System should deny requests if excessive amount of requests has been made.
-####2.3.4 All passwords stored in the database must be hashed and encrypted.
-####2.3.5 The system shall check that an authorization bearer token is present and correctly formed
+#### 2.3.1 The system should use https, so that the traffic between browser (or app) and the web server is encrypted.
+#### 2.3.2 The system shall resist to unauthorized attempts at usage 
+#### 2.3.3 System should deny requests if excessive amount of requests has been made.
+#### 2.3.4 All passwords stored in the database must be hashed and encrypted.
+#### 2.3.5 The system shall check that an authorization bearer token is present and correctly formed
 
 ### 2.4 Annotations
-####2.4.1 The platform should support W3C Web Annotation Data Model  
-####2.4.2 Web Annotation Protocol shall be followed to store annotations.
+#### 2.4.1 The platform should support W3C Web Annotation Data Model  
+#### 2.4.2 Web Annotation Protocol shall be followed to store annotations.
 
 ### 2.5 Portability
 
-####2.5.1 The application shall be compatible with various Android devices and web browsers.
+#### 2.5.1 The application shall be compatible with various Android devices and web browsers.
 
 ### 2.6 Capacity
 
-####2.6.1 The system must meet the agreed capacity requirements. 
+#### 2.6.1 The system must meet the agreed capacity requirements. 
