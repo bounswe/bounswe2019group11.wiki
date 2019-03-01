@@ -5,6 +5,7 @@
 ### Traders Platform
 - [Requirements](https://github.com/bounswe/bounswe2019group11/wiki/Project-Requirements)
 - [Questions on Project](https://github.com/bounswe/bounswe2019group11/wiki/Questions-on-Project) 
+- [Mockups](https://github.com/bounswe/bounswe2019group11/wiki/Mockups)
 ### Meeting Notes
 - [Meeting #3 - 28.02.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%233-28.02.2019)
 - [Meeting #2 - 21.02.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%232-21.02.2019)
