@@ -65,3 +65,27 @@ is going on in the stock market by reading articles and following  economic even
 
 # Persona 3
 
+### Ugur Gultekin - Trader User
+* 24 years old
+* He is from Duzce but lives in Istanbul.
+* He is an economics student at Bogazici University.
+* He took course CMPE 483 and he has experienced with trading cryptocurrency.
+* He wants to make money quickly, and he is interested in latest technology and stock market.
+
+### Preconditions
+1. Ugur is logged in to the platform.
+2. Ugur has already made trading on the platform.
+
+### Scenario
+
+1. Ugur goes to events section.
+2. Ugur sees a trading competition by Genesis Vision that is one of the cryptocurrency.
+3. Ugur thinks this cryptocurrency's price will increase, so he buys it. 
+4. Ugur sets sell order that if cryptocurrency's price increases ten percent, he will sell half of cryptocurrency.
+
+### Acceptance Criteria 
+
+1. Ugur is able to see events section.
+2. Ugur is able to read events that he interested in.
+3. Ugur is able to buy cryptocurrency.
+4. Ugur is able to set a sell order in order to put a limit on his profit/loss.
