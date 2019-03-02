@@ -1,5 +1,39 @@
 # Persona 1
 
+### User Story -Cansu Tekin - Basic User
+
+Cansu Tekin is one of those regular students you can see in the campus. She's 20 years old, has dreams and does internships on finance companies like her peers. Her parents live in a remote city in Anatolia and support her during her education. She's having trouble saving money because her daily spendings are forcing her budget. She is into economic articles and has plans about buying and selling stocks in the future. But first she needs to read and learn about the latest economic events. Also, she needs to track the currency levels according to these economic events so that she can understand the behaviour of currency in this context. So, she's a fitting user for our traders' site. She's been a basic user for 2 months and enjoying features of the website from then day by day. She follows a couple of trader users and tracks their activities.
+
+### Persona
+
+* 20 years old
+* Lives in İstanbul
+* Undergraduate student in Economics 
+* Away from her family
+* Wants to has an experience with finance issues and figure out what the hell
+is going on in the stock market by reading articles and following  economic events
+
+### Preconditions
+
+1. Cansu is logged in to the platform as a basic user
+2. Cansu has already followed some user profile in the platform
+3. Cansu has already has a portfolio 
+4. Cansu is able to read articles and  comment about articles
+
+### Scenario
+
+1. Cansu enters the home page
+2. Cansu clicks the article which stands first place of the recommended articles 
+3. Cansu rates the article just read and makes comment about it
+4. Cansu follows a user which She saw at the comment section
+
+### Acceptance Criteria 
+
+1. Cansu is able to read articles that published on the platform
+2. Cansu is able to rank articles that she read 
+3. Cansu is able to see comments that were written by other users
+4. Cansu is able to make comment about articles on the platform
+5. Cansu is able to follow a user who has an account in the platform 
 # Persona 2
 
 ### Kâni Hayal - Trader User
