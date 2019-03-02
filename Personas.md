@@ -1,4 +1,6 @@
 # Persona 1
+
+# Persona 2
 ### Kâni Hayal
 * 39 years old
 * Lives in İstanbul
@@ -24,3 +26,6 @@
 2. Kâni should be able to see the trading equipments that he manages from the `Portfolio` page.
 3. Kâni should be able to see the statistics related to the trading equipments on its page.
 4. Kâni should be able to make predictions about whether value of the trading equipment will increase or decrease.
+
+# Persona 3
+
