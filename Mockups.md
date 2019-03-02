@@ -1,4 +1,4 @@
-# User Scenario 1
+# User Scenario 2
 
 ## Flow
 
