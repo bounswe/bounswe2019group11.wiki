@@ -2,7 +2,7 @@
 
 # Persona 2
 ### Kâni Hayal
-* 39 years old
+* 43 years old
 * Lives in İstanbul
 * The Chief Human Resources Officer in a technology company 
 * Married with one child
