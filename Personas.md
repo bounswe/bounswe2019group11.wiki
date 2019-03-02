@@ -6,6 +6,7 @@
 * Lives in İstanbul
 * The Chief Human Resources Officer in a technology company 
 * Married with one child
+* He is busy in his job and family life but wants to make some invesment
 
 ### Preconditions
 1. Kâni is logged in to the platform.
