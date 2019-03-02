@@ -123,33 +123,40 @@
 
 ### 2.1 Accessibility and Availability
 
-- The system should work on any web browsers.
-- The system should be available %99 of the time.
-- If a failure happens, system should be back up within 2 hours.
-- The application shall be provided for both web and mobile platforms.
+#### 2.1.1 The system should work on web browsers that supports Javascript ES6.
+##### 2.1.1.1 Chrome 58 and above
+##### 2.1.1.2 Firefox 54 and above
+##### 2.1.1.3 Edge 14 and above
+##### 2.1.1.4 Safari 10 and above
+ 
+#### 2.1.2 The system should be available %99 of the time.
+
+#### 2.1.3 The application shall be provided for both web browsers and Android mobile devices.
 
 ### 2.2 Performance and Response Time
 
-- The system shall work with up to a thousand HTTPS requests without crashing.
-- The system shall respond to all search requests in 2 seconds.
+#### 2.2.1 The system shall work with up to a thousand HTTPS requests without crashing.
+#### 2.2.2 The system shall respond to all search requests under 5 seconds.
 
 ### 2.3 Security
 
-- The system should use https, so that the traffic between browser (or app) and the web server is encrypted.
-- The system shall resist to unauthorized attempts at usage 
-- System should deny requests if excessive amount of requests has been made.
-- All passwords stored in the database must be hashed and encrypted.
-- The system shall check that an authorization bearer token is present and correctly formed
+#### 2.3.1 The system should use https, so that the traffic between browser (or app) and the web server is encrypted.
+#### 2.3.2 The system shall resist to unauthorized attempts at usage 
+#### 2.3.3 System should deny requests if excessive amount of requests has been made.
+##### 2.3.3.1 Rate-Limit protocol will be provided by our hosting company.
+##### 2.3.3.2 System accepts HTTP requests up to 1000.
+
+#### 2.3.4 All passwords stored in the database must be hashed and encrypted by npm bcryptjs package.
+#### 2.3.5 The system shall check that an authorization bearer token is present and correctly formed
 
 ### 2.4 Annotations
-- The platform should support W3C Web Annotation Data Model  
-- Web Annotation Protocol shall be followed to store annotations.
+#### 2.4.1 The platform shall support W3C Web Annotation Data Model  
+#### 2.4.2 Web Annotation Protocol shall be followed to store annotations.
 
 ### 2.5 Portability
 
-- The application shall be compatible with various Android devices and web browsers.
+#### 2.5.1 The application shall be compatible with various Android devices and web browsers that supports Javascrit ES6.
 
 ### 2.6 Capacity
 
-- The system must meet the agreed capacity requirements. 
-
+#### 2.6.1 The system must meet the agreed capacity requirements. 
