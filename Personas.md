@@ -2,7 +2,7 @@
 
 # Persona 2
 
-### Kâni Hayal
+### Kâni Hayal - Trader User
 * 43 years old
 * Lives in İstanbul
 * The Chief Human Resources Officer in a technology company 
