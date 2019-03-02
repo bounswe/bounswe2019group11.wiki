@@ -3,7 +3,6 @@
 # Persona 2
 
 ### Kâni Hayal
-![](https://www.photobox.co.uk/my/photo/full?photo_id=501696479350)
 * 43 years old
 * Lives in İstanbul
 * The Chief Human Resources Officer in a technology company 
