@@ -15,7 +15,8 @@
 ![portfolio](https://user-images.githubusercontent.com/23437545/53695845-af4c8e80-3dd1-11e9-922c-91ef55cdb552.png)
 
 - Kâni goes to his favorite trading equipment's page and makes a prediction about the trading equipment.
-![tradingequipment](https://user-images.githubusercontent.com/23437545/53687776-b3cd6480-3d49-11e9-8428-3ff2ea9b6ee4.png)
+![tradingequipment](https://user-images.githubusercontent.com/23437545/53696700-e6736d80-3dda-11e9-9158-d8e7f15795b5.png)
+
 
 # User Scenario 3
 
