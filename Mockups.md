@@ -1,3 +1,9 @@
+# User Scenario 1
+
+## Flow
+
+...
+
 # User Scenario 2
 
 ## Flow
@@ -10,3 +16,17 @@
 
 - Kâni goes to his favorite trading equipment's page and makes a prediction about the trading equipment.
 ![tradingequipment](https://user-images.githubusercontent.com/23437545/53687776-b3cd6480-3d49-11e9-8428-3ff2ea9b6ee4.png)
+
+# User Scenario 3
+
+## Flow
+- Ugur checks his investment on the My Investments page.
+![myinvestments1](https://user-images.githubusercontent.com/23437545/53696669-94324c80-3dda-11e9-8e09-2544776d984c.png)
+
+- Ugur goes to Events section and sees a trading competition by Genesis Vision that is one of the cryptocurrencies.
+
+There will be an image here.
+
+- Ugur thinks this cryptocurrency's price will increase, so he buys it. Also Ugur sets sell order that if cryptocurrency's price increases ten percent, he will sell half of his own cryptocurrency.
+![myinvestments2](https://user-images.githubusercontent.com/23437545/53696670-94324c80-3dda-11e9-8110-314d041fe556.png)
+
