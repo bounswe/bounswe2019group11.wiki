@@ -49,5 +49,5 @@
 |3|Hasan-Aysu|Design mock up pages|03.03.2019 @23.00|
 |4|İbrahim-Alperen-Alkım|Prepare a basic user persona and story and put it to wiki page |02.03.2019 @23.00|
 |5|Cumhur-Enes-Bekir|Prepare a trader user persona and story and put it to wiki page  |02.03.2019 @23.00|
-|6|Cumhur-Enes-Bekir|Prepare a trader user persona and story and put it to wiki page  |02.03.2019 @23.00|
+|6|Semih-Doğa-Metin|Prepare a trader user persona and story and put it to wiki page  |02.03.2019 @23.00|
 |7|Everyone|Open an issue that defining your work|02.03.2019 @23.00|
