@@ -54,20 +54,20 @@
 - Users shall rename their portfolio. 
 - Users shall have **Events** section.
 - User profiles shall be either public or private to the other users.
-- User with the private profile should be followed to see contents in a private user profile.
+- User with the private profile shall be followed to see contents in a private user profile.
 
 ##### 1.1.1.1 Basic Users
 
 - Basic users shall see their profit/loss amount in terms of the currency they choose by manually entering their investments.
 
-#### 1.1.1.2 Traders
+##### 1.1.1.2 Traders
 
 - Traders are required to provide also an ID number and an IBAN while signing up.
 - Traders shall see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
 - Traders will be able to trade equipments.
 - Traders shall have a **My Investments** section.
 
-### 1.1.2 Guest Requirements
+#### 1.1.2 Guest Requirements
 
 - Non of the above requirements apply.
 - Guests are restricted to view the prices of a trading equipment and user comments on trading equipments.
