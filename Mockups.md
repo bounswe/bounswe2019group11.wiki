@@ -1,13 +1,21 @@
 # User Scenario 1
 
 ## Flow
-- Cansu enters the home page
+- Cansu enters the home page.
 
 ![home](https://user-images.githubusercontent.com/23139429/53697932-6d2e4780-3de7-11e9-9ea1-c2ebf70b42b3.png)
-- Cansu clicks the article which stands first place of the recommended articles
 
-- Cansu rates the article just read and makes comment about it
-- Cansu follows a user which She saw at the comment section
+- Cansu clicks the article which stands first place of the recommended articles.
+
+![article](https://user-images.githubusercontent.com/23139429/53699594-17639a80-3dfb-11e9-84e9-4d945e357d82.png)
+
+- Cansu rates the article, just reads and makes comment about it. She rates the article by clicking on the stars, she gave 5 stars to this article. Also, she likes the article by clicking "thumbs up" icon.
+
+![comment](https://user-images.githubusercontent.com/23139429/53699957-98706100-3dfe-11e9-8f69-9734ee77f242.png)
+
+- Cansu clicks on a user in the comment section and goes to her profile page. She follows the user which she saw at the comment section.
+
+![profile](https://user-images.githubusercontent.com/23139429/53700595-0ddf3000-3e05-11e9-975f-e7f705e9d761.png)
 
 # User Scenario 2
 
