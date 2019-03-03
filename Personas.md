@@ -74,7 +74,8 @@ is going on in the stock market by reading articles and following  economic even
 
 ### Preconditions
 1. Ugur is logged in to the platform.
-2. Ugur has already made trading on the platform.
+2. Ugur has a portfolio.
+3. Ugur has already made trading on the platform.
 
 ### Scenario
 
