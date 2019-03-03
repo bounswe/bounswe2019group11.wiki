@@ -74,19 +74,21 @@ is going on in the stock market by reading articles and following  economic even
 
 ### Preconditions
 1. Ugur is logged in to the platform.
-2. Ugur has a portfolio.
-3. Ugur has already made trading on the platform.
+2. Ugur has made just one investment on the platform.
+3. Ugur's investment cost him some money.
+4. Ugur is on the 'My Investments' section.
 
 ### Scenario
 
-1. Ugur goes to events section.
-2. Ugur sees a trading competition by Genesis Vision that is one of the cryptocurrencies.
-3. Ugur thinks this cryptocurrency's price will increase, so he buys it. 
-4. Ugur sets sell order that if cryptocurrency's price increases ten percent, he will sell half of his own cryptocurrency.
+1. Ugur checks his investment on the 'My Investments' page.
+2. Ugur goes to 'Events' section.
+3. Ugur sees a trading competition by Genesis Vision that is one of the cryptocurrencies.
+4. Ugur thinks this cryptocurrency's price will increase, so he buys it. 
+5. Ugur sets sell order that if cryptocurrency's price increases ten percent, he will sell half of his own cryptocurrency.
 
 ### Acceptance Criteria 
 
-1. Ugur is able to see events section.
-2. Ugur is able to read events that he interested in.
-3. Ugur is able to buy cryptocurrency.
-4. Ugur is able to set a sell order in order to put a limit on his profit/loss.
+1. Ugur should be able to see 'Events' section.
+2. Ugur should be able to read events that he interested in.
+3. Ugur should be able to buy cryptocurrency.
+4. Ugur should be able to set a sell order in order to put a limit on his profit/loss.
