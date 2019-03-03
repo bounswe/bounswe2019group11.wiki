@@ -1,5 +1,4 @@
-# Requirements
-## Glossary
+# Glossary
 **Article:** A piece of writing on a specific subject on the traders platform that users write.
 
 **Basic user:** A person who is registered to the system and can access the basic functionalities.
@@ -37,126 +36,168 @@
 **Username:**  A unique name of identification used by a registered user.
 
 
+# Requirements
 
 ## 1. Functional Requirements
 
-### 1.1 User Requirements
+- ### 1.1 User Requirements
 
-#### 1.1.1 General Requirements
+    - #### 1.1.1. Common User Requirements
 
-- Users shall sign up to the platform providing necessary information, i.e. name, surname, e-mail address and location.
-- Users shall provide their location information via Google Maps.
-- Users shall validate their e-mail addresses.
-- Users shall have a **Profit/Loss** section which is private to the user.
-- Users shall follow and trade equipments such as indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies.
-- Users shall have at least one portfolio.
-- Users shall share their portfolio in their profile page and follow other the shared portfolio. 
-- Users shall rename their portfolio. 
-- Users shall have **Events** section.
-- User profiles shall be either public or private to the other users.
-- User with the private profile shall be followed to see contents in a private user profile.
+        - ##### 1.1.1.1. Sign Up Requirements
+            - **1.1.1.1.1.** Users shall be able to sign up to the platform providing necessary information, i.e. name, surname, e-mail address and location.
+            - **1.1.1.1.2.** Users shall be able to provide their location information via Google Maps.
+            - **1.1.1.1.3.** Users shall be able validate their e-mail addresses.
 
-##### 1.1.1.1 Basic Users
+        - ##### 1.1.1.2. Sign In Requirements
+            - **1.1.1.2.1** Users shall be able to sign in with their e-mail address and password.
+            - **1.1.1.2.2** Users should be able to sign in with their Google account.
 
-- Basic users shall see their profit/loss amount in terms of the currency they choose by manually entering their investments.
+        - ##### 1.1.1.3. Profile Requirements
+            - **1.1.1.3.1.** User profiles shall be either public or private to the other users.
+            - **1.1.1.3.2.** User with the private profile shall be followed to see contents in a private user profile.
 
-##### 1.1.1.2 Traders
+        - ##### 1.1.1.4. Portfolio Requirements
+            - **1.1.1.4.1.** Users shall have at least one portfolio.
+            - **1.1.1.4.2.** Users shall be able to create, rename and delete portfolios.
+            - **1.1.1.4.3.** Users shall be able to share their portfolio in their profile page and follow other shared portfolios.
+            - **1.1.1.4.4.** Users shall be able to add trading equipments to their portfolio.
 
-- Traders are required to provide also an ID number and an IBAN while signing up.
-- Traders shall see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
-- Traders will be able to trade equipments.
-- Traders shall have a **My Investments** section.
+        - ##### 1.1.1.5. User Specific Events Requirements
+            - **1.1.1.5.1.** Users shall be able to have an **Events** section. In this section, users can chase economic events with different significance levels.
+            - **1.1.1.5.2.** Users should be able to filter economic events by considering their significance level and country base.
 
-#### 1.1.2 Guest Requirements
+        - ##### 1.1.1.6. Profit/Loss Requirements
+            - **1.1.1.6.1.** Users shall have a **Profit/Loss** section which is private to the user.
 
-- Non of the above requirements apply.
-- Guests are restricted to view the prices of a trading equipment and user comments on trading equipments.
+        - ##### 1.1.1.7. Article Requirements
+            - **1.1.1.7.1.** - Users shall be able to share their ideas as articles.
+            - **1.1.1.7.2.** - Users shall be able to comment on the articles.
+            - **1.1.1.7.3.** - Users shall be able to rate the articles.
 
-### 1.2 System Requirements
+        - ##### 1.1.1.8. Alert Requirements
+            - **1.1.1.8.1.** Users shall be able to set alerts for trading equipments.
 
-#### 1.2.1 Trading Requirements
+        - ##### 1.1.1.9. Prediction Requirements
+            - **1.1.1.9.1.** Users shall be able to make predictions about the trading equipments.
+            - **1.1.1.9.2.** User's prediction success rate shall be available on their profile.
 
-- Traders shall be able to trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
-- Traders shall be able to comment on trading equipment.
+        - ##### 1.1.1.10. Searching Requirements
+            - **1.1.1.10.1.** - Users shall be able to search for other users.
+            - **1.1.1.10.2.** - Users shall be able to search for other users by location.
+            - **1.1.1.10.3.** - Users shall be able to search for trading equipments.
+            - **1.1.1.10.4.** - Users shall be able to search for events.
 
-#### 1.2.2 Article Requirements
+        - ##### 1.1.1.11. Social Requirements
+            - **1.1.1.11.1.** Users shall be able send follow requests to other users.
+            - **1.1.1.11.2.** Users shall be able accept or decline follow requests.
+            - **1.1.1.11.3.** Users shall be able follow trading equipments.
+            - **1.1.1.11.4.** Users shall be able comment on trading equipments.
 
-- Users shall be able to share their ideas as articles.
-- Users shall be able to comment on the articles.
-- Users shall be able to rate the articles.
+    - #### 1.1.2. Basic User Requirements
+        - **1.1.2.1.** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
 
-#### 1.2.3 Alert Requirements
+    - #### 1.1.3. Trader User Requirements
+        - **1.1.3.1.** Traders are required to provide an ID number and an IBAN while signing up.
+        - **1.1.3.2.** Traders shall be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
+        - **1.1.3.3.** Traders shall be able to trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
+        - **1.1.3.4.** Traders shall have a **My Investments** section.
 
-- Users shall be able to set alerts for trading equipment.
-- System shall be able to notify the users in accordance to their alerts.
+    - #### 1.1.4. Guest Requirements
+        - **1.1.4.1.** Guests shall be able to view prices of trading equipments, user comments and articles and events.
+        - **1.1.4.1.** Guests shall be able to use searching functionality.
 
-#### 1.2.4 Prediction Requirements
 
-- System shall be able to make predictions about the trading equipment.
-- Users shall be able to make predictions about the trading equipment
+- ### 1.2. System Requirements
 
-#### 1.2.5 Searching Requirements
+    - #### 1.2.1. Searching Requirements
+        - **1.2.1.1.** System shall consider all the information available in user profiles, trading equipments and articles while performing the search.
+        - **1.2.1.1.** System shall allow semantic search. System shall also display the users, trading equipments and articles that have semantic relationship with the search tags in the search results.
 
-- Users shall be able to search other users.
-- Users shall be able to search trading equipment.
-- System shall consider all the information available in user profiles and trading equipment.
-- Users shall be able to search other users by location.
-- System shall allow semantic search. System shall also display the users, trading equipment and articles that have semantic relationship with the searching tags in the search results.
+    - #### 1.2.2. Events Requirements
+        - **1.2.2.1.** Events shall have different significance levels. (e.g., one star, two stars, three stars)
+        - **1.2.2.2.** Events shall be filtered by significance levels and country base.
 
-### 1.3 Trade Equipment Requirements
-- Trade equipment shall be indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
-- Trade equipment should have some functionalities such as the previous close, the percentage change with the previous close, amount change with the previous close, day’s range, and moving averages.
+    - #### 1.2.3. Investments Requirements
+        - **1.2.3.1.** Investments shall be made with any trading equipment.
+        - **1.2.3.2.** Investments section shall be private to user.
+        - **1.2.3.3.** Investments should contain some functionality such as buy/sell order for a specified rate, set a stop/loss limit.
 
-### 1.4 Events Requirements
-- Events shall have different significance levels. (e.g., one star, two stars, three stars)
-- Events should be filtered by significance levels and country base.
+    - #### 1.2.4. Trading Equipment Requirements
 
-### 1.5 Investments Requirements
-- Investments should be any trading equipment.
-- Investments should be private.
-- Investments should contain some functionalities such as buy/sell order for a specified rate, set a stop/loss limit.
+        - ##### 1.2.4.1 Trading Equipment Examples
+            - **1.2.4.1.1.** Indicies
+                - **1.2.4.1.1.1.** S&P 500
+                - **1.2.4.1.1.2.** Dow 30
+                - **1.2.4.1.1.3.** Nasdaq 100
+            - **1.2.4.1.1.** Stocks
+                - **1.2.4.1.1.1.** General Electric Company (GE)
+                - **1.2.4.1.1.2.** Microsoft Corporation (MSFT)
+                - **1.2.4.1.1.3.** HP Inc. (HPQ)
+            - **1.2.4.1.1.** ETFs
+                - **1.2.4.1.1.1.** SPDR S&P 500 ETF (SPY)
+                - **1.2.4.1.1.2.** Invesco QQQ Trust (QQQ)
+                - **1.2.4.1.1.3.** iShares Gold Trust (IAU)
+            - **1.2.4.1.1.** Commodities
+                - **1.2.4.1.1.1.** Gold
+                - **1.2.4.1.1.2.** Silver
+                - **1.2.4.1.1.3.** Crude Oil
+            - **1.2.4.1.1.** Currencies
+                - **1.2.4.1.1.1.** USD
+                - **1.2.4.1.1.2.** EUR
+                - **1.2.4.1.1.3.** TRY
+            - **1.2.4.1.1.** Funds
+                - **1.2.4.1.1.1.** Pimco Total Return (PTTAX)
+                - **1.2.4.1.1.2.** Vanguard Total Stock Market Index Fund (VTSMX)
+                - **1.2.4.1.1.3.** American Funds Growth Fund of America (AGTHX)
+            - **1.2.4.1.1.** Bonds
+                - **1.2.4.1.1.1.** Treasury Bonds
+                - **1.2.4.1.1.2.** Municipal Bonds
+                - **1.2.4.1.1.3.** Corporate Bonds
+            - **1.2.4.1.1.** Cryptocurrencies
+                - **1.2.4.1.1.1.** Bitcoin
+                - **1.2.4.1.1.2.** Ethereum
+                - **1.2.4.1.1.3.** Monero
 
-### 1.6 Recommendation Requirements
-- Recommendation should recommend articles or trading equipment to the users based on their histories
+        - ##### 1.2.4.2. Trading Equipment Functionality
+            - **1.2.4.2.1.** Trade equipments should have some functionality such as the previous close, the percentage change with the previous close, amount change with the previous close, day’s range, and moving averages.
 
-## 2. Nonfunctional Requirements
+    - #### 1.2.5. Alert Requirements
+        - **1.2.5.1.** System shall be able to notify the users in accordance to their alerts.
 
-### 2.1 Accessibility and Availability
+    - #### 1.2.6. Recommendation Requirements
+        - **1.2.6.1.** System should recommend articles or trading equipments to the users based on their histories.
 
-#### 2.1.1 The system should work on web browsers that supports Javascript ES6.
-##### 2.1.1.1 Chrome 58 and above
-##### 2.1.1.2 Firefox 54 and above
-##### 2.1.1.3 Edge 14 and above
-##### 2.1.1.4 Safari 10 and above
- 
-#### 2.1.2 The system should be available %99 of the time.
+## 2. Non-functional Requirements
 
-#### 2.1.3 The application shall be provided for both web browsers and Android mobile devices.
+- ### 2.1. Accessibility and Availability
+    - **2.1.1.** The system should work on web browsers that supports Javascript ES6.
+        - **2.1.1.1.** Chrome 58 and above
+        - **2.1.1.2.** Firefox 54 and above
+        - **2.1.1.3.** Edge 14 and above
+        - **2.1.1.4.** Safari 10 and above
+    - **2.1.2.** The system should be available %99 of the time.
+    - **2.1.3.** The application shall be provided for both web browsers and Android mobile devices.
 
-### 2.2 Performance and Response Time
+- ### 2.2. Performance and Response Time
+    - **2.2.1.** The system shall work with up to a thousand HTTPS requests without crashing.
+    - **2.2.2.** The system shall respond to all search requests under 5 seconds.
 
-#### 2.2.1 The system shall work with up to a thousand HTTPS requests without crashing.
-#### 2.2.2 The system shall respond to all search requests under 5 seconds.
+- ### 2.3. Security
+    - **2.3.1.** The system should use https, so that the traffic between browser (or app) and the web server is encrypted.
+    - **2.3.2.** The system shall resist to unauthorized attempts at usage
+    - **2.3.3.** System should deny requests if excessive amount of requests has been made.
+        - **2.3.3.1.** Rate-Limit protocol will be provided by our hosting company.
+        - **2.3.3.2.** System accepts HTTP requests up to 1000.
+    - **2.3.4.** All passwords stored in the database must be hashed and encrypted by npm bcryptjs package.
+    - **2.3.5.** The system shall check that an authorization bearer token is present and correctly formed
 
-### 2.3 Security
+- ### 2.4. Annotations
+    - **2.4.1.** The platform shall support W3C Web Annotation Data Model
+    - **2.4.2.** Web Annotation Protocol shall be followed to store annotations.
 
-#### 2.3.1 The system should use https, so that the traffic between browser (or app) and the web server is encrypted.
-#### 2.3.2 The system shall resist to unauthorized attempts at usage 
-#### 2.3.3 System should deny requests if excessive amount of requests has been made.
-##### 2.3.3.1 Rate-Limit protocol will be provided by our hosting company.
-##### 2.3.3.2 System accepts HTTP requests up to 1000.
+- ### 2.5. Portability
+     - **2.5.1.** The application shall be compatible with various Android devices and web browsers that supports Javascrit ES6.
 
-#### 2.3.4 All passwords stored in the database must be hashed and encrypted by npm bcryptjs package.
-#### 2.3.5 The system shall check that an authorization bearer token is present and correctly formed
-
-### 2.4 Annotations
-#### 2.4.1 The platform shall support W3C Web Annotation Data Model  
-#### 2.4.2 Web Annotation Protocol shall be followed to store annotations.
-
-### 2.5 Portability
-
-#### 2.5.1 The application shall be compatible with various Android devices and web browsers that supports Javascrit ES6.
-
-### 2.6 Capacity
-
-#### 2.6.1 The system must meet the agreed capacity requirements. 
+- ### 2.6. Capacity
+     - **2.6.1.** The system must meet the agreed capacity requirements.
