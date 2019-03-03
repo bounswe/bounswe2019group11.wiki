@@ -4,7 +4,7 @@
 - [Communication Plan](https://github.com/bounswe/bounswe2019group11/wiki/Communication-Plan)
 ### Traders Platform
 - [Requirements](https://github.com/bounswe/bounswe2019group11/wiki/Project-Requirements)
-- [Questions on Project](https://github.com/bounswe/bounswe2019group11/wiki/Questions-on-Project) 
+- [Customer Meetings](https://github.com/bounswe/bounswe2019group11/wiki/Customer-Meetings) 
 - [Personas](https://github.com/bounswe/bounswe2019group11/wiki/Personas)
 - [Mockups](https://github.com/bounswe/bounswe2019group11/wiki/Mockups)
 ### Meeting Notes
