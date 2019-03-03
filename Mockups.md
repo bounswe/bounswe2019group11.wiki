@@ -1,8 +1,12 @@
 # User Scenario 1
 
 ## Flow
+- Cansu enters the home page
+![home](https://user-images.githubusercontent.com/23139429/53697932-6d2e4780-3de7-11e9-9ea1-c2ebf70b42b3.png)
+- Cansu clicks the article which stands first place of the recommended articles
 
-...
+- Cansu rates the article just read and makes comment about it
+- Cansu follows a user which She saw at the comment section
 
 # User Scenario 2
 
