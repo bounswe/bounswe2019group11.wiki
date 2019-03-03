@@ -1,4 +1,4 @@
-# Questions from Meeting 2
+# Customer Meeting 2 - Questions and Answers (21.02.2019)
 1. Who will make the predictions stated on paragraph 1? 
 
 The predictions will only be made by the users. In different parities' pages there will be a survey with only 2 options: will the parity increase or decrease? These predictions can only be submitted and they must be submitted before 3 pm. After some number of predictions (can be 5 or 10) are made by the user, the prediction success rate will start to show up in the user's page. 
@@ -48,3 +48,19 @@ Users won't trade with eachother, instead, the application/website will have all
 11. Will the annotations be public? 
 
 The annotations will be seen by other users and they must follow the protocols given in the project description.
+
+***
+
+# Customer Meeting 3 - Notes  (21.02.2019)
+* Mockup will show the critical features as much as possible
+
+* For both mobile and web versions there will be mockups
+
+* Real data must be used
+
+* Mobile version will be user friendly 
+
+* For scenarios it will be easy to follow the event flow ( explantions will be added to mockups)
+
+* Between the mockup examples there can be minor differences such as the color and font
+
