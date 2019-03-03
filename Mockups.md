@@ -39,7 +39,7 @@
 
 - Ugur goes to Events section and sees a trading competition by Genesis Vision that is one of the cryptocurrencies.
 
-There will be an image here.
+![web](https://user-images.githubusercontent.com/23139429/53701154-4aae2580-3e0b-11e9-858f-eeea7ae98baa.png)
 
 - Ugur thinks this cryptocurrency's price will increase, so he buys it. Also Ugur sets sell order that if cryptocurrency's price increases ten percent, he will sell half of his own cryptocurrency.
 ![myinvestments2](https://user-images.githubusercontent.com/23437545/53696670-94324c80-3dda-11e9-8110-314d041fe556.png)
