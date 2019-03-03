@@ -79,9 +79,9 @@ is going on in the stock market by reading articles and following  economic even
 ### Scenario
 
 1. Ugur goes to events section.
-2. Ugur sees a trading competition by Genesis Vision that is one of the cryptocurrency.
+2. Ugur sees a trading competition by Genesis Vision that is one of the cryptocurrencies.
 3. Ugur thinks this cryptocurrency's price will increase, so he buys it. 
-4. Ugur sets sell order that if cryptocurrency's price increases ten percent, he will sell half of cryptocurrency.
+4. Ugur sets sell order that if cryptocurrency's price increases ten percent, he will sell half of his own cryptocurrency.
 
 ### Acceptance Criteria 
 
