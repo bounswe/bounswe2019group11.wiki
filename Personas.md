@@ -65,7 +65,13 @@ is going on in the stock market by reading articles and following  economic even
 
 # Persona 3
 
-### Ugur Gultekin - Trader User
+### User Story - Ugur Gultekin - Trader User
+
+Ugur Gultekin is an economics student at Bogazici University. He's 24 years old and he decide to become a stockbroker.
+His parents live in Duzce but he lives with friends in Istanbul. Ugur wants to make money quickly in order to live more
+comfortably. He thinks that value of blockchain technology and cryptocurrency will increase in the future. Ugur wants to enter the cryptocurrency exchange, but he does not have enough experince to become stockbroker of cryptocurrency. Ugur registers as a trader user to our trader platform. He expects to gain experince by following cryptocurrency market. He enjoys features of website and he follows news about cryptocurrency. He will invest one of the cryptocurrency when the time comes.
+ 
+### Persona
 * 24 years old
 * He is from Duzce but lives in Istanbul.
 * He is an economics student at Bogazici University.
