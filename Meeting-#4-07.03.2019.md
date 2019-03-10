@@ -45,7 +45,7 @@
 |1|Enes-Aysu-Hasan-Alkım|Create use case diagrams| 12.03.2019 @23.00|
 |2|Alperen-Bekir-Cumhur-Doğa|Create class diagrams| 14.03.2019 @23.59|
 |3|Metin-Semih-İbrahim|Create sequence diagrams| 17.03.2019 @23.59|
-|4|-|Create stories for persona 2 and 3| 17.03.2019 @23.59|
+|4|-Cumhur Kılıç|Create stories for persona 2 and 3| 17.03.2019 @23.59|
 |5| Alperen |Add group photo to home page| 17.03.2019 @23.59|
 
 
