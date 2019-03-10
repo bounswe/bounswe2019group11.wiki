@@ -1,13 +1,13 @@
 # Glossary
 **Article:** A piece of writing on a specific subject on the traders platform that users write.
 
-**Basic user:** A person who is registered to the system and can access the basic functionalities.
+**Basic user:** A person who is registered to the system and can access the basic functionalities like creating a portfolio and keeping track of their profit/loss, following other users, portfolios and trading equipment, sharing, commenting and rating articles.
 
-**Buy Order:** An order to a broker to purchase a specific quantity of a trading equipment in specific price.
+**Buy Order:** Order given by the trading users, in order to make an investment on a specific trading equipment at a specific price.
 
-**Event:** An economic event that is significant.
+**Economic Event:** An economic event that is significant.
 
-**Investment:** Trading equipment that the users have.
+**Investment:** An asset or item acquired with the goal of generating income or appreciation.
 
 **Guest:** A person who is not signed-in.
 
@@ -15,7 +15,7 @@
 
 **Portfolio:** A collection of trading equipment that user puts together to follow.
 
-**Prediction Success Rate:** The ratio of prediction success that can be seen in the user profile.
+**Prediction Success Rate:** The ratio of prediction success that is about trading equipment's price in the future and the ratio of prediction success can be seen in the user profile.
 
 **Profit/Loss:** the difference between the amount earned and the amount spent in buying, operating, or producing any trading equipment.
 
@@ -27,14 +27,11 @@
 
 **System :** The entire application with every feature, for both web and Android.
 
-**Trader:** A person who is register to the system and can access all functionalities.
+**Trading user:** A person who is register to the system and the user who has capabilities of basic user and is capable of trading/investing in any trading equipment.
 
-**Trading equipment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies.
-
-**Trader platform:** Software provided by a stock broker in order to buy and sell shares in the stock market.
+**Trading equipment:** Materials that can buy or sell in the platform such as indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies.
 
 **Username:**  A unique name of identification used by a registered user.
-
 
 # Requirements
 
