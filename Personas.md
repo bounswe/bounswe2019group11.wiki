@@ -36,7 +36,14 @@ is going on in the stock market by reading articles and following  economic even
 5. Cansu is able to follow a user who has an account in the platform 
 # Persona 2
 
-### Kâni Hayal - Trader User
+### User Story - Kâni Hayal - Trader User
+
+Kani lives in Istanbul. He works as the  Chief Human Resources Officer in a technology company. He is married and has three children. So while being busy with his job he also has to spend time with his family. Besides he likes sticking around with his friends and sometimes goes fishing. 
+He is happy with his job and his salary. He does not have big dreams about having much more money and being richer but he likes following the market and makes investments. 
+He checks his profit/loss amount, portfoli and he makes a prediction. 
+
+### Persona
+
 * 43 years old
 * Lives in İstanbul
 * The Chief Human Resources Officer in a technology company 
