@@ -7,7 +7,8 @@
 - [Customer Meetings](https://github.com/bounswe/bounswe2019group11/wiki/Customer-Meetings) 
 - [Personas](https://github.com/bounswe/bounswe2019group11/wiki/Personas)
 - [Mockups](https://github.com/bounswe/bounswe2019group11/wiki/Mockups)
-- [Use Cases ](https://github.com/bounswe/bounswe2019group11/wiki/Use-Cases)
+- [Use Case Diagram](https://github.com/bounswe/bounswe2019group11/wiki/Use-Cases)
+- [Class Diagram](https://github.com/bounswe/bounswe2019group11/wiki/Class-Diagram)
 ### Meeting Notes
 - [Meeting #4 - 07.03.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%234-07.03.2019)
 - [Meeting #3 - 28.02.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%233-28.02.2019)
