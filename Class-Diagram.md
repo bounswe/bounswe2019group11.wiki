@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/bounswe/bounswe2019group11/master/Resources/UML%20Class%20Diagram.png)
