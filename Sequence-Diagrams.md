@@ -2,7 +2,10 @@
 ![register](https://user-images.githubusercontent.com/32493039/54494626-675b5a80-48ed-11e9-9880-67696f723351.png)
 
 # Making Comment
-![article_comment-1](https://user-images.githubusercontent.com/32493039/54494627-675b5a80-48ed-11e9-839a-2b1ccb6bc1b6.png)
+![article_comment-1](https://user-images.githubusercontent.com/32493039/54495062-8f4cbd00-48f1-11e9-849a-f2383bffb5b3.png)
+
+# Making Prediction
+![make_prediction-1](https://user-images.githubusercontent.com/32493039/54495067-94117100-48f1-11e9-93c0-d4cf13279471.png)
 
 # Creating Article
 ![creating article](https://user-images.githubusercontent.com/29387993/54490913-674a6300-48cb-11e9-955e-0d6458c835b4.png)
