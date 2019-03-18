@@ -15,3 +15,6 @@
 
 # Creating portfolio
 ![creating-portfolio](https://user-images.githubusercontent.com/29387993/54493516-0ed29000-48e2-11e9-93da-abf30390288f.png)
+
+# Follow a User
+![follow](https://user-images.githubusercontent.com/32520017/54502161-42410900-493a-11e9-871e-bdea91872c55.png)
