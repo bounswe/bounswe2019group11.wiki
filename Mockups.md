@@ -15,7 +15,11 @@
 
 - Cansu clicks on a user in the comment section and goes to her profile page. She follows the user which she saw at the comment section.
 
-![profile](https://user-images.githubusercontent.com/23139429/53700595-0ddf3000-3e05-11e9-975f-e7f705e9d761.png)
+![profile](https://user-images.githubusercontent.com/23139429/54871460-1653d680-4dc5-11e9-92b5-832e437d45a8.png)
+
+- Cansu views the prediction success rates of the user.
+
+![predictions](https://user-images.githubusercontent.com/23139429/54871437-c37a1f00-4dc4-11e9-96aa-0eede328d7a8.png)
 
 # User Scenario 2
 
@@ -39,7 +43,7 @@
 
 - Ugur goes to Events section and sees a trading competition by Genesis Vision that is one of the cryptocurrencies.
 
-![web](https://user-images.githubusercontent.com/23139429/53701154-4aae2580-3e0b-11e9-858f-eeea7ae98baa.png)
+![events](https://user-images.githubusercontent.com/23139429/54871290-c5db7980-4dc2-11e9-9406-0c964b2cf760.png)
 
 - Ugur thinks this cryptocurrency's price will increase, so he buys it. Also Ugur sets sell order that if cryptocurrency's price increases ten percent, he will sell half of his own cryptocurrency.
 ![myinvestments2](https://user-images.githubusercontent.com/23437545/53696670-94324c80-3dda-11e9-8110-314d041fe556.png)
