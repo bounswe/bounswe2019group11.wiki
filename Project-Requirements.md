@@ -5,7 +5,7 @@
 
 **Buy Order:** Order given by the trading users, in order to make an investment on a specific trading equipment at a specific price.
 
-**Economic Event:** An economic event that is significant.
+**Economic Event:** Events that have an effect on trading equipments such as Interest Rate Decision in Turkey.
 
 **Investment:** An asset or item acquired with the goal of generating income or appreciation.
 
