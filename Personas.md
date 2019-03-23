@@ -25,7 +25,8 @@ is going on in the stock market by reading articles and following  economic even
 1. Cansu enters the home page
 2. Cansu clicks the article which stands first place of the recommended articles 
 3. Cansu rates the article just read and makes comment about it
-4. Cansu follows a user which She saw at the comment section
+4. Cansu follows a user which she saw at the comment section
+5. Cansu views the prediction success rates of the user
 
 ### Acceptance Criteria 
 
