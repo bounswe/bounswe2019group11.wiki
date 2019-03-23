@@ -74,6 +74,7 @@
 
         - ##### 1.1.1.8. Alert Requirements
             - **1.1.1.8.1.** Users shall be able to set alerts for trading equipments.
+            - **1.1.1.8.2.** Users shall be able to set alerts for events.
 
         - ##### 1.1.1.9. Prediction Requirements
             - **1.1.1.9.1.** Users shall be able to make predictions about the trading equipments.
