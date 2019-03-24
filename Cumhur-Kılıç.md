@@ -2,6 +2,7 @@ I'm Cumhur Kılıç. I'm a computer engineering student at Boğaziçi University
 ##Interest
 * Machine Learning
 * Internet of Things
+
 ##Extracurricular
 *I'm a member of Boğaziçi University İLKYAR (Foundation of Helping Primary Schools) 
 *I am a board member of EREC.
