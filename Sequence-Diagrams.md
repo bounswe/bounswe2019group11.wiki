@@ -8,7 +8,7 @@
 ![make_prediction-1](https://user-images.githubusercontent.com/32493039/54495067-94117100-48f1-11e9-93c0-d4cf13279471.png)
 
 # Creating Article
-![creating article](https://user-images.githubusercontent.com/29387993/54886484-68662c00-4e99-11e9-92ba-bef17d09209f.png)
+![creating article (1)](https://user-images.githubusercontent.com/29387993/54886536-efb39f80-4e99-11e9-97cc-bb4c74f43c5c.png)
 
 # Searching
 ![search](https://user-images.githubusercontent.com/29387993/54886435-f0980180-4e98-11e9-91ea-04f4850a1d2a.png)
