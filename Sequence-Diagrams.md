@@ -1,5 +1,6 @@
 # Register
-![register](https://user-images.githubusercontent.com/32493039/54494626-675b5a80-48ed-11e9-9880-67696f723351.png)
+![54494626-675b5a80-48ed-11e9-9880-67696f723351](https://user-images.githubusercontent.com/32493039/54886602-c8a99d80-4e9a-11e9-8c9a-9a1067a67528.png)
+
 
 # Making Comment
 ![article_comment-1](https://user-images.githubusercontent.com/32493039/54495062-8f4cbd00-48f1-11e9-849a-f2383bffb5b3.png)
