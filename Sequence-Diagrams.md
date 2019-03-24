@@ -3,7 +3,7 @@
 
 
 # Making Comment
-![article_comment-1](https://user-images.githubusercontent.com/32493039/54495062-8f4cbd00-48f1-11e9-849a-f2383bffb5b3.png)
+![comment](https://user-images.githubusercontent.com/32493039/54886906-4f13ae80-4e9e-11e9-869a-a0b0916f980a.png)
 
 # Making Prediction
 ![make_prediction-1](https://user-images.githubusercontent.com/32493039/54495067-94117100-48f1-11e9-93c0-d4cf13279471.png)
