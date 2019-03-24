@@ -1,5 +1,7 @@
 #  Welcome to the bounswe2019group11 wiki!
 
+![group pic](https://i.ibb.co/1fBvMXk/IMG-3250.jpg)
+
 Hello and welcome to our GitHub Wiki Page.
 
 We are currently building a traders platform for who is interested finance at any level. You'll be able to trade currencies, chase economic events, share your ideas as articles, follow users and more. **Stay tuned!**
