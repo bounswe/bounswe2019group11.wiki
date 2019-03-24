@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/bounswe/bounswe2019group11/master/Resources/UML%20Class%20Diagram%20-%20UML%20Class%20Diagram.png)
+![UML Class Diagram - UML Class Diagram](https://user-images.githubusercontent.com/29387993/54886251-16bca200-4e97-11e9-9a28-998607fcd61a.png)
