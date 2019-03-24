@@ -96,13 +96,19 @@ comfortably. He thinks that value of blockchain technology and cryptocurrency wi
 
 1. Ugur checks his investment on the `My Investments` page.
 2. Ugur goes to `Events` section.
-3. Ugur sees a trading competition by Genesis Vision that is one of the cryptocurrencies.
-4. Ugur thinks this cryptocurrency's price will increase, so he buys it. 
-5. Ugur sets sell order that if cryptocurrency's price that he bought  increases ten percent, he will sell half of his own cryptocurrency.
+3. After going to 'Events' section he looks at some recent economic events.
+4. Ugur filters those economic events according to their significance level.
+5. Ugur sees a trading competition by Genesis Vision that is one of the cryptocurrencies.
+6. Ugur thinks this cryptocurrency's price will increase, so he buys it. 
+7. Ugur sets sell order that if cryptocurrency's price that he bought  increases ten percent, he will sell half of his own cryptocurrency.
+8. Ugur sets alert about the cryptocurrency he bought so that he could sell them if the cryptocurrency's price will decrease.
 
 ### Acceptance Criteria 
 
-1. Ugur should be able to see `Events` section.
-2. Ugur should be able to read events that he interested in.
-3. Ugur should be able to buy cryptocurrency.
-4. Ugur should be able to set a sell order in order to put a limit on his profit/loss.
+1. Ugur should be able to sign-up by providing her username and password. (1.1.1.1.1)
+2. Ugur should be able to have "My Investment" section where they can invest in any trading equipment. (1.1.3.4)
+3. Ugur shall be able to have an Events section. In this section, users can chase economic events with different significance levels.(1.1.1.5.1)
+4. Ugur should be able to see to chase economic events and filter those events by considering the significance level and country base. (1.1.1.5.2)
+5. Ugur should be able to buy cryptocurrency. (1.1.3.2)
+6. Ugur should be able to set a sell order in order to put a limit on his profit/loss.(1.2.3.3)
+7. Ugur should be able to set  set alerts for trading equipments. (1.1.1.8.1)
