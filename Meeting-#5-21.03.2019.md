@@ -31,7 +31,10 @@
 
 ## Meeting Notes
 
-1. 
+1. Reviewed both feedbacks for assignment 3 and assignment 4.
+2. Use case team, class diagram team and sequence diagram teams explained their diagrams.
+3. Discussed the given feedback, made decisions on which feedbacks to take action and which to not.
+4. Opened issues on diagrams.
 
 ## Action Items
 
