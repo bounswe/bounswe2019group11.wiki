@@ -46,3 +46,4 @@
 |4|Hasan|Update mockups according to given feedback 3|24.03.2019 @23.00|
 |6|Alkım - Enes - Hasan - Aysu|Update use case diagram according to feedbacks|24.03.2019 @23.00|
 |5|Aysu|Update home page|24.03.2019 @23.00|
+|5|Metin - Semih - İbrahim|Update sequence diagrams|24.03.2019 @23.00|
