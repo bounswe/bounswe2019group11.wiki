@@ -45,6 +45,5 @@
 
 ![events](https://user-images.githubusercontent.com/23139429/54871290-c5db7980-4dc2-11e9-9406-0c964b2cf760.png)
 
-- Ugur thinks this cryptocurrency's price will increase, so he buys it. Also Ugur sets sell order that if cryptocurrency's price increases ten percent, he will sell half of his own cryptocurrency.
+- Ugur thinks this cryptocurrency's price will increase, so he buys it. Also, Ugur sets sell order that if cryptocurrency's price that he bought increases a specific amount, he will sell half of his own cryptocurrency.
 ![myinvestments2](https://user-images.githubusercontent.com/23437545/53696670-94324c80-3dda-11e9-8110-314d041fe556.png)
-
