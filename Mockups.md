@@ -45,5 +45,7 @@
 
 ![events](https://user-images.githubusercontent.com/23139429/54871290-c5db7980-4dc2-11e9-9406-0c964b2cf760.png)
 
-- Ugur thinks this cryptocurrency's price will increase, so he buys it. Also, Ugur sets sell order that if cryptocurrency's price that he bought increases a specific amount, he will sell half of his own cryptocurrency.
+- Ugur thinks this cryptocurrency's price will increase, so he buys it. 
 ![myinvestments2](https://user-images.githubusercontent.com/23437545/53696670-94324c80-3dda-11e9-8110-314d041fe556.png)
+- Ugur sets sell order that if cryptocurrency's price that he bought increases a specific amount, he will sell half of his own cryptocurrency.
+![SellOrder](https://user-images.githubusercontent.com/23437545/54880843-8e201080-4e5a-11e9-853e-092bf8330659.png)
