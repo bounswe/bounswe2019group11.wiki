@@ -30,11 +30,11 @@ is going on in the stock market by reading articles and following  economic even
 
 ### Acceptance Criteria 
 
-1. Cansu is able to read articles that published on the platform
-2. Cansu is able to rank articles that she read 
-3. Cansu is able to see comments that were written by other users
-4. Cansu is able to make comment about articles on the platform
-5. Cansu is able to follow a user who has an account in the platform 
+1. Cansu is able to read articles that published on the platform (1.1.1.7.4)
+2. Cansu is able to rank articles that she read (1.1.1.7.3)
+3. Cansu is able to see comments that were written by other users (1.1.1.7.5)
+4. Cansu is able to make comment about articles on the platform (1.1.1.7.2)
+5. Cansu is able to follow a user who has an account in the platform (1.1.1.11.1)
 # Persona 2
 
 ### User Story - Kâni Hayal - Trader User
@@ -59,17 +59,17 @@ He checks his profit/loss amount, portfoli and he makes a prediction.
 
 ### Scenario
 
-1. Kâni checks his profit/loss amount on the `Profit/Loss` page.
+1. Kâni checks his profit/loss amount on the `Profit/Loss` page. 
 2. Kâni enters his `Portfolio` page.
 3. Kâni goes to his favorite trading equipment's page.
 4. Kâni makes a prediction about the trading equipment.
 
 ### Acceptance Criteria 
 
-1. Kâni should be able to see his profit/loss with respect to trading he has done on the platform and elsewhere.
-2. Kâni should be able to see the trading equipments that he manages from the `Portfolio` page.
-3. Kâni should be able to see the statistics related to the trading equipments on its page.
-4. Kâni should be able to make predictions about whether value of the trading equipment will increase or decrease.
+1. Kâni should be able to see his profit/loss with respect to trading he has done on the platform and elsewhere. (1.1.1.6.1)
+2. Kâni should be able to see the trading equipments that he manages from the `Portfolio` page. (1.1.1.4)
+3. Kâni should be able to see the statistics related to the trading equipments on its page. (1.1.3.2)
+4. Kâni should be able to make predictions about whether value of the trading equipment will increase or decrease. (1.1.1.9)
 
 # Persona 3
 
