@@ -71,6 +71,9 @@
             - **1.1.1.7.1.** - Users shall be able to share their ideas as articles.
             - **1.1.1.7.2.** - Users shall be able to comment on the articles.
             - **1.1.1.7.3.** - Users shall be able to rate the articles.
+            - **1.1.1.7.4.** - Articles shall be able to be seen by other users.
+            - **1.1.1.7.5.** - Comments shall be able to be seen by other users.
+            - **1.1.1.7.6.** - Article scorings shall be able to be seen by other users.
 
         - ##### 1.1.1.8. Alert Requirements
             - **1.1.1.8.1.** Users shall be able to set alerts for trading equipments.
