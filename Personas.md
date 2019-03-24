@@ -101,7 +101,7 @@ comfortably. He thinks that value of blockchain technology and cryptocurrency wi
 5. Ugur sees a trading competition by Genesis Vision that is one of the cryptocurrencies.
 6. Ugur thinks this cryptocurrency's price will increase, so he buys it. 
 7. Ugur sets sell order that if cryptocurrency's price that he bought  increases a specific amount, he will sell half of his own cryptocurrency.
-8. Ugur sets alert about the cryptocurrency he bought so that he could sell them if the cryptocurrency's price will decrease.
+8. Ugur sets alert about the cryptocurrency so that he could buy them if the cryptocurrency's price will decrease. 
 
 ### Acceptance Criteria 
 
