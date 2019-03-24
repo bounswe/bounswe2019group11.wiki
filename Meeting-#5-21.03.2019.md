@@ -37,4 +37,5 @@
 
 ||Person|Action|Deadline|
 |-|-|-|-|
-|1|...|...|...|
+|1|Cumhur| Edit class diagram|24.03.2019 @23.00|
+|2|...|...|...|
