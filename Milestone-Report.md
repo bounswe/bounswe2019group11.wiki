@@ -45,7 +45,7 @@ Requirements, personas and mockups were the deliverables in which we focused on 
 |Doğa Yüksel||
 |Hasan Yaman||
 |İbrahim Kamacı||
-|Metin Dumandağ|Wrote the system requirements. Enumareted requirements. Wrote the preconditions, scenario and acceptance criteria for the persona 2. Created sequence diagrams for creating an article, searching and creating a portfolio. Wrote the evaluation for the requirements, personas & mockups and diagrams for the deliverables section of the milestone report.|
+|Metin Dumandağ|Wrote the system requirements. Enumerated requirements. Wrote the preconditions, scenario and acceptance criteria for the persona 2. Created sequence diagrams for creating an article, searching and creating a portfolio. Wrote the evaluation for the requirements, personas & mockups and diagrams for the deliverables section of the milestone report.|
 |Semih Akgül||
 
 
