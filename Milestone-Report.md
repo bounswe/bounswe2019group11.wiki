@@ -53,7 +53,7 @@ Requirements, personas and mockups were the deliverables in which we focused on 
 |Bekir Yıldırım||
 |Burak Enes Çakıcı||
 |Cumhur Kılıç||
-|Doğa Yüksel||
+|Doğa Yüksel|Wrote down remote repository part of git research page. Helped update the requirements according to feedback. Worked on the class diagram and figuring out realtions between classes. |
 |Hasan Yaman||
 |İbrahim Kamacı||
 |Metin Dumandağ|Wrote the system requirements. Enumerated requirements. Wrote the preconditions, scenario and acceptance criteria for the persona 2. Created sequence diagrams for creating an article, searching and creating a portfolio. Wrote the evaluation for the requirements, personas & mockups and diagrams for the deliverables section of the milestone report.|
