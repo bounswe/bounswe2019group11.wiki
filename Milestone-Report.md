@@ -36,7 +36,7 @@ Requirements, personas and mockups were the deliverables in which we focused on 
 
 |Name|Work Done|
 |-|-|
-|Alkım Ece Toprak||
+|Alkım Ece Toprak|Updated the requirements according to the first meeting with the customer. Helped create persona 1's back story and worked on the scenario. Worked on the use case diagram for signing up, logging in and requirements for the portfolios. Prepared and finalized the first Milestone Report.  |
 |Alperen Değirmenci||
 |Aysu Sayın||
 |Bekir Yıldırım||
