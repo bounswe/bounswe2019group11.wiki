@@ -50,10 +50,10 @@ Requirements, personas and mockups were the deliverables in which we focused on 
 |Alkım Ece Toprak|Updated the requirements according to the first meeting with the customer. Helped create persona 1's back story and worked on the scenario. Worked on the use case diagram for signing up, logging in and requirements for the portfolios. Prepared and finalized the first Milestone Report.  |
 |Alperen Değirmenci||
 |Aysu Sayın|Updated read.me according to the updates on the project. Took part in writing glossary. Created the mockup for persona 1. Created the events page for third mockup. Took part in making use case diagram: follow user, profile and improved some other parts. Gathered information and prepared the first Milestone Report.|
-|Bekir Yıldırım||
+|Bekir Yıldırım|Wrote the first version of the User Requirements. Helped create the fabrication person, Persona 3, and make story and scenario for this. Worked on the class diagram and have drawn the diagram that we created with our teammates by LucidChart. Also helped write list, status and evaluation of deliverables. |
 |Burak Enes Çakıcı|I wrote the first version of the User Requirements under Functional Requirements. I drew the Use Case diagram for the Guest user and helped for Basic & Trader users'. I summarized the work done until the first Milestone for the report.|
 |Cumhur Kılıç||
-|Doğa Yüksel|Wrote down remote repository part of git research page. Helped update the requirements according to feedback. Worked on the class diagram and figuring out realtions between classes. |
+|Doğa Yüksel|Wrote down remote repository part of git research page. Helped update the requirements according to feedback. Worked on the class diagram and figuring out relations between classes. |
 |Hasan Yaman||
 |İbrahim Kamacı||
 |Metin Dumandağ|Wrote the system requirements. Enumerated requirements. Wrote the preconditions, scenario and acceptance criteria for the persona 2. Created sequence diagrams for creating an article, searching and creating a portfolio. Wrote the evaluation for the requirements, personas & mockups and diagrams for the deliverables section of the milestone report.|
