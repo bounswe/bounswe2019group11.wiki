@@ -131,34 +131,34 @@
                 - **1.2.4.1.1.1.** S&P 500
                 - **1.2.4.1.1.2.** Dow 30
                 - **1.2.4.1.1.3.** Nasdaq 100
-            - **1.2.4.1.1.** Stocks
-                - **1.2.4.1.1.1.** General Electric Company (GE)
-                - **1.2.4.1.1.2.** Microsoft Corporation (MSFT)
-                - **1.2.4.1.1.3.** HP Inc. (HPQ)
-            - **1.2.4.1.1.** ETFs
-                - **1.2.4.1.1.1.** SPDR S&P 500 ETF (SPY)
-                - **1.2.4.1.1.2.** Invesco QQQ Trust (QQQ)
-                - **1.2.4.1.1.3.** iShares Gold Trust (IAU)
-            - **1.2.4.1.1.** Commodities
-                - **1.2.4.1.1.1.** Gold
-                - **1.2.4.1.1.2.** Silver
-                - **1.2.4.1.1.3.** Crude Oil
-            - **1.2.4.1.1.** Currencies
-                - **1.2.4.1.1.1.** USD
-                - **1.2.4.1.1.2.** EUR
-                - **1.2.4.1.1.3.** TRY
-            - **1.2.4.1.1.** Funds
-                - **1.2.4.1.1.1.** Pimco Total Return (PTTAX)
-                - **1.2.4.1.1.2.** Vanguard Total Stock Market Index Fund (VTSMX)
-                - **1.2.4.1.1.3.** American Funds Growth Fund of America (AGTHX)
-            - **1.2.4.1.1.** Bonds
-                - **1.2.4.1.1.1.** Treasury Bonds
-                - **1.2.4.1.1.2.** Municipal Bonds
-                - **1.2.4.1.1.3.** Corporate Bonds
-            - **1.2.4.1.1.** Cryptocurrencies
-                - **1.2.4.1.1.1.** Bitcoin
-                - **1.2.4.1.1.2.** Ethereum
-                - **1.2.4.1.1.3.** Monero
+            - **1.2.4.1.2.** Stocks
+                - **1.2.4.1.2.1.** General Electric Company (GE)
+                - **1.2.4.1.2.2.** Microsoft Corporation (MSFT)
+                - **1.2.4.1.2.3.** HP Inc. (HPQ)
+            - **1.2.4.1.3.** ETFs
+                - **1.2.4.1.3.1.** SPDR S&P 500 ETF (SPY)
+                - **1.2.4.1.3.2.** Invesco QQQ Trust (QQQ)
+                - **1.2.4.1.3.3.** iShares Gold Trust (IAU)
+            - **1.2.4.1.4.** Commodities
+                - **1.2.4.1.4.1.** Gold
+                - **1.2.4.1.4.2.** Silver
+                - **1.2.4.1.4.3.** Crude Oil
+            - **1.2.4.1.5.** Currencies
+                - **1.2.4.1.5.1.** USD
+                - **1.2.4.1.5.2.** EUR
+                - **1.2.4.1.5.3.** TRY
+            - **1.2.4.1.6.** Funds
+                - **1.2.4.1.6.1.** Pimco Total Return (PTTAX)
+                - **1.2.4.1.6.2.** Vanguard Total Stock Market Index Fund (VTSMX)
+                - **1.2.4.1.6.3.** American Funds Growth Fund of America (AGTHX)
+            - **1.2.4.1.7.** Bonds
+                - **1.2.4.1.7.1.** Treasury Bonds
+                - **1.2.4.1.7.2.** Municipal Bonds
+                - **1.2.4.1.7.3.** Corporate Bonds
+            - **1.2.4.1.8.** Cryptocurrencies
+                - **1.2.4.1.8.1.** Bitcoin
+                - **1.2.4.1.8.2.** Ethereum
+                - **1.2.4.1.8.3.** Monero
 
         - ##### 1.2.4.2. Trading Equipment Functionality
             - **1.2.4.2.1.** Trade equipments should have some functionality such as the previous close, the percentage change with the previous close, amount change with the previous close, day’s range, and moving averages.
