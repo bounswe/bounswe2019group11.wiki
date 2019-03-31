@@ -49,7 +49,7 @@ Requirements, personas and mockups were the deliverables in which we focused on 
 |-|-|
 |Alkım Ece Toprak|Updated the requirements according to the first meeting with the customer. Helped create persona 1's back story and worked on the scenario. Worked on the use case diagram for signing up, logging in and requirements for the portfolios. Prepared and finalized the first Milestone Report.  |
 |Alperen Değirmenci||
-|Aysu Sayın||
+|Aysu Sayın|Updated read.me according to the updates on the project. Took part in writing glossary. Created the mockup for persona 1. Created the events page for third mockup. Took part in making use case diagram: follow user, profile and improved some other parts. Gathered information and prepared the first Milestone Report.|
 |Bekir Yıldırım||
 |Burak Enes Çakıcı||
 |Cumhur Kılıç||
