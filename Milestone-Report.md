@@ -62,7 +62,9 @@ Requirements, personas and mockups were the deliverables in which we focused on 
 ## Tools
  **Github:**  GitHub is a web-based version-control and collaboration platform for software developers.Github is our main base while designing our Trader project. All tasks that are agreed upon in weekly meeting assigned to team members via Github platform. We used wikipages like a gathering point especially when a task  consists of subtasks. We did issue management properly in our Github page and it made our work follow easy. 
 
-**Mockups:** We designed and created our mockups by using moqups.com.
+**Moqups:** We designed and created our mockups by using moqups.com.
 Moqups is a streamlined web app that helps developers create and collaborate on wireframes, mockups, diagrams and prototypes. The platform has mockup template therefore even we had not known how to design and create a mockup, We had created mobile and web mockups.
+
+**Lucidchart:** Lucidchart is an online diagramming tool that provides individuals with a web-based flowchart platform loaded with multiple features and capabilities to help them with their diagramming needs. 
 
 ## Project Management
