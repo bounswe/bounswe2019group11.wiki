@@ -4,6 +4,17 @@
 
 Our project is a social platform for people who consider themselves as traders. People can signup and log in the platform to take advantage of more advanced features such as buying and selling trading equipment. However, users can use searching functionality without login and signup. Guest users also can view articles, events, trading equipment, and comments. Fundamentally, there are two types of users: basic and trader. Basic users can create, comment and rank on the articles. In addition, they can create and share portfolios. Not only that, they can add trading equipment to the created portfolios. They can also chase economic events and filter them by country and significance levels. Our platform has more advanced features such as setting an alert, making a prediction about trading equipment and following trading equipment. Trader users have all the functionality that basic users have and they have extra features such as trading indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies. They have an extra "My Investments" section that enables them to set buy and sell order. Another cool feature of the platform is people can follow other people. In a nutshell, our platform creates a connection between people who have interested in trading and trading world. Stay tuned!
 
+## What is done for Milestone 1
+
+* We set our base requirements for the platform based on customer's needs.
+* We created 3 different personas and outlined different usage scenarios of the platform to show possible actions that can be taken.
+* We supported these user scenarios by visualizing them as Mockups.
+* We drew Use Case diagrams that explicitly shows which users can do which actions. The diagram made use of inheretence, extends and includes.
+* We designed the Class Diagram in order to specify the basic design principles of the platform.
+* We depicted some of the actions in Sequence diagrams which show what happens behind the scene step by step using the design made in Class Diagram.
+
+We successfuly completed the tasks asked for the 1st Milestone. We are in close contact with our customer and frequently get feedback. We take the feedback serious and review our deliverables and make the necessary changes.
+
 # List and status of deliverables
 
 |Name|Delivery Date|Delivered|
