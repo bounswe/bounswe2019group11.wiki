@@ -65,6 +65,8 @@ Requirements, personas and mockups were the deliverables in which we focused on 
 **Moqups:** We designed and created our mockups by using moqups.com.
 Moqups is a streamlined web app that helps developers create and collaborate on wireframes, mockups, diagrams and prototypes. The platform has mockup template therefore even we had not known how to design and create a mockup, We had created mobile and web mockups.
 
-**Lucidchart:** Lucidchart is an online diagramming tool that provides individuals with a web-based flowchart platform loaded with multiple features and capabilities to help them with their diagramming needs. 
+**Lucidchart:** Lucidchart is an online diagramming tool that provides individuals with a web-based flowchart platform loaded with multiple features and capabilities. We used while creating the diagrams. After creating the first diagram you became familiar with the tool quickly and the following ones are done easily.
 
 ## Project Management
+Working as a team is a lot harder than working as individuals. First of all, we were newly met people and had to adapt to each other and feel comfortable enough to express our ideas and ask questions about the current subjects if existed. On the contrary of timidity, there may be conflicts among group members maybe rising from problems such as lack of participation of some members or unequal distribution of roles. 
+In our group, we have a warm environment that any member can freely contribute to the project and ask questions at any time.  Duties were distributed based on voluntariness. Knowing and adapting to each other or making jobs done were not challenging for our group. What most challanged us during this process was setting a proper time and coming together because 
