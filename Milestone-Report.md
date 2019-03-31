@@ -58,3 +58,11 @@ Requirements, personas and mockups were the deliverables in which we focused on 
 |İbrahim Kamacı|Took responsibility in writing user scenario of basic user and wrote acceptance criteria of it.Prepared sequence diagram (follow a user) with Lucidchart tool according to class diagram of our project. Prepared evaluation of tools and project management part in our first milestone report.|
 |Metin Dumandağ|Wrote the system requirements. Enumerated requirements. Wrote the preconditions, scenario and acceptance criteria for the persona 2. Created sequence diagrams for creating an article, searching and creating a portfolio. Wrote the evaluation for the requirements, personas & mockups and diagrams for the deliverables section of the milestone report.|
 |Semih Akgül|I attended the first three customer meetings and informed my friends about the discussions during the meetings. I also updated Customer Meeting page and added new notes. I made the second user's persona and created its user story. Determined the absent accaptence criterias in the Personas page. I created and updated the sequence diagrams about registering, making comments and making predictions. |
+# Executive Summary
+## Tools
+ **Github:**  GitHub is a web-based version-control and collaboration platform for software developers.Github is our main base while designing our Trader project. All tasks that are agreed upon in weekly meeting assigned to team members via Github platform. We used wikipages like a gathering point especially when a task  consists of subtasks. We did issue management properly in our Github page and it made our work follow easy. 
+
+**Moqups:** We designed and created our mockups by using moqups.com.
+Moqups is a streamlined web app that helps developers create and collaborate on wireframes, mockups, diagrams and prototypes. The platform has mockup template therefore even we had not known how to design and create a mockup, We had created mobile and web mockups.
+
+## Project Management
