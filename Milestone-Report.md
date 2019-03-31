@@ -8,11 +8,17 @@ Our project is a social platform for people who consider themselves as traders. 
 
 |Name|Delivery Date|Delivered|
 |-|-|-|
+|Communication Plan|Mar 4, 2019|Yes|
 |Requirements|Feb 25, 2019|Yes|
 |Personas & Mockups|Mar 4, 2019|Yes|
 |Diagrams|Mar 18, 2019|Yes|
 
+
 # Evaluation of the status of deliverables and its impact on the project plan
+
+## Communication Plan
+
+Information on how should we communicate. It is functional and it managed our communication.
 
 ## Requirements
 
