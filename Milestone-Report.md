@@ -3,3 +3,25 @@
 ## Project Introduction
 
 Our project is a social platform for people who consider themselves as traders. People can signup and log in the platform to take advantage of more advanced features such as buying and selling trading equipment. However, users can use searching functionality without login and signup. Guest users also can view articles, events, trading equipment, and comments. Fundamentally, there are two types of users: basic and trader. Basic users can create, comment and rank on the articles. In addition, they can create and share portfolios. Not only that, they can add trading equipment to the created portfolios. They can also chase economic events and filter them by country and significance levels. Our platform has more advanced features such as setting an alert, making a prediction about trading equipment and following trading equipment. Trader users have all the functionality that basic users have and they have extra features such as trading indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies. They have an extra "My Investments" section that enables them to set buy and sell order. Another cool feature of the platform is people can follow other people. In a nutshell, our platform creates a connection between people who have interested in trading and trading world. Stay tuned!
+
+# List and status of deliverables
+
+|Name|Delivery Date|Delivered|
+|-|-|-|
+|Requirements|Feb 25, 2019|Yes|
+|Personas & Mockups|Mar 4, 2019|Yes|
+|Diagrams|Mar 18, 2019|Yes|
+
+# Evaluation of the status of deliverables and its impact on the project plan
+
+## Requirements
+
+Requirements were the foundation of this project. Everything we do after the creation of the requirements was based on it. It wasn't easy to create a draft version of the requirements but we managed to do it by dividing it into different categories such as functional and non-functional requirements. Since the functional requirements were too broad to handle directly, we divided it also to the user and system requirements. After getting the draft version done, we followed an iterative process and did lots of revisions according to other deliverables and customer feedbacks. Although we have nearly finalized the requirements for now, when we start implementing the project, there will probably be lots of changes. 
+
+## Personas & Mockups
+
+For this deliverable, we divide our team into four groups. Three of the groups created three different personas. Each persona consisted of a short background story for the user and a brief summary of the persona. Also, we listed preconditions, scenario and acceptance criteria for each persona. After that, the fourth group created mockups for the scenarios we have created. Mockups and personas were great chances to get a feeling about the project. It helped us a lot to look into the project with the eyes of the users. Also, it was the first time which we had concrete ideas about the implementation of the project.
+
+## Diagrams
+
+Requirements, personas and mockups were the deliverables in which we focused on the what part of the project. With the use case, class and sequence diagrams we started to think about how part. Use case diagrams were based on the requirements. We listed what can the guests, basic users and trader users can do according to our requirements. Class diagrams consisted of concrete representations of the different parts of the projects such as trading equipment, events, users and so on. For each class, we added fields that represents the state of the instances of that class and methods that takes user input or these states variables as the parameters. To represent the relations between classes we followed the UML syntax. Finally, we created sequence diagrams that were based on some of the use cases. We demonstrated these use cases with the fields and methods of the particular classes that we think will interact while the users or the guests perform that use case. We are satisfied with the results of these diagrams. We think that our use cases consist almost all the functionalities that will be available on the system, class diagrams represent the system as a whole well  and sequence diagrams demonstrates the use cases good enough with the help of the design of the classes. Since our design and implementation will follow an iterative process, when we start implementing the project, there will be changes on the designs of the classes and sequence diagrams.
