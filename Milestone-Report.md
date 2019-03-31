@@ -31,3 +31,18 @@ For this deliverable, we divide our team into four groups. Three of the groups c
 ## Diagrams
 
 Requirements, personas and mockups were the deliverables in which we focused on the what part of the project. With the use case, class and sequence diagrams we started to think about how part. Use case diagrams were based on the requirements. We listed what can the guests, basic users and trader users can do according to our requirements. Class diagrams consisted of concrete representations of the different parts of the projects such as trading equipment, events, users and so on. For each class, we added fields that represents the state of the instances of that class and methods that takes user input or these states variables as the parameters. To represent the relations between classes we followed the UML syntax. Finally, we created sequence diagrams that were based on some of the use cases. We demonstrated these use cases with the fields and methods of the particular classes that we think will interact while the users or the guests perform that use case. We are satisfied with the results of these diagrams. We think that our use cases consist almost all the functionalities that will be available on the system, class diagrams represent the system as a whole well  and sequence diagrams demonstrates the use cases good enough with the help of the design of the classes. Since our design and implementation will follow an iterative process, when we start implementing the project, there will be changes on the designs of the classes and sequence diagrams.
+
+# A summary of work done by each team member 
+
+|Name|Work Done|
+|-|-|
+|Aysu Sayın||
+|Aysu Sayın||
+|Aysu Sayın||
+|Aysu Sayın||
+|Aysu Sayın||
+|Aysu Sayın||
+|Aysu Sayın||
+|Aysu Sayın||
+
+
