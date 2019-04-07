@@ -35,12 +35,13 @@ Name - Duration - Start - Finish - Predecessors - Resource Names
 * Open an issue that defining your work - 3days - 28/02/2019 - 02/03/2019 - - Everyone
 
 # Meeting #2
-*First draft of Requirements - 3 days - 21/02/2019 - 24/02/2019  - - -
-*System Requirements - 3 days - 21/02/2019 - 24/02/2019 -- Metin Dumandağ
-*Non-Functional Requirements - 3 days - 21/02/2019 - 24/02/2019 -- İbrahim Kamacı
-*User Requirements - 3 days - 21/02/2019 - 24/02/2019 -- Burak Enes Çakıcı, Bekir Yıldırım
-*Arrangement of Requirements - 3 days - 21/02/2019 - 24/02/2019 - Doğa Yüksel, Hasan Yaman 
-*Glossary - 2 days - 22/02/2019 - 24/02/2019 - Aysu Sayın, Cumhur Kılıç 
-
+* First draft of Requirements - 3 days - 21/02/2019 - 24/02/2019  - - -
+* System Requirements - 3 days - 21/02/2019 - 24/02/2019 -- Metin Dumandağ
+* Non-Functional Requirements - 3 days - 21/02/2019 - 24/02/2019 -- İbrahim Kamacı
+* User Requirements - 3 days - 21/02/2019 - 24/02/2019 -- Burak Enes Çakıcı, Bekir Yıldırım
+* Arrangement of Requirements - 3 days - 21/02/2019 - 24/02/2019 - Doğa Yüksel, Hasan Yaman 
+* Glossary - 2 days - 22/02/2019 - 24/02/2019 - Aysu Sayın, Cumhur Kılıç 
+* Create questions to be asked to the customer - 1 day - 21/02/2019 - 22/02/2019 - - Everyone
+* Create personal Wiki pages - 3 day - 21/02/2019 - 24/02/2019 - - Everyone
 
 # Meeting #1
