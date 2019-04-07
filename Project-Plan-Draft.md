@@ -37,8 +37,24 @@ Name - Duration - Start - Finish - Predecessors - Resource Names
 # Meeting #2
 * First draft of Requirements - 3 days - 21/02/2019 - 24/02/2019  - - -
 * System Requirements - 3 days - 21/02/2019 - 24/02/2019 -- Metin Dumandağ
+* Searching Requirements
+* Events Requirements
+* Investments Requirements
+* Trading Equipment Requirements
+* Alert Requirements
+* Recommendation Requirements
 * Non-Functional Requirements - 3 days - 21/02/2019 - 24/02/2019 -- İbrahim Kamacı
+* Accessibility and Availability
+* Performance and Response Time
+* Security
+* Annotations
+* Portability
+* Capacity
 * User Requirements - 3 days - 21/02/2019 - 24/02/2019 -- Burak Enes Çakıcı, Bekir Yıldırım
+* Common User Requirements
+* Guest User Requirements
+* Basic User Requirements
+* Trader User Requirements
 * Arrangement of Requirements - 3 days - 21/02/2019 - 24/02/2019 - Doğa Yüksel, Hasan Yaman 
 * Glossary - 2 days - 22/02/2019 - 24/02/2019 - Aysu Sayın, Cumhur Kılıç 
 * Create questions to be asked to the customer - 1 day - 21/02/2019 - 22/02/2019 - - Everyone
