@@ -15,8 +15,8 @@ Name - Duration - Start - Finish - Predecessors - Resource Names
   * Update mockup 1 and 2 according to given feedback - 21/03/2019 - 24/03/2019 - - Aysu Sayın
   * Update mockup 3 according to given feedback - 21/03/2019 - 24/03/2019 - - Hasan Yaman
 * Revise use case diagrams - 21/03/2019 17.00 - 24/03/2019 23.59 - - Alkım Ece Toprak, Burak Enes Çakıcı, Hasan Yaman, Aysu Sayın
-* Update home page - 3 days - 21/03/2019 - 24/03/2019 - - Aysu Sayın
-* Revise sequence diagrams - 3 days - 21/03/2019 - 24/03/2019 - - Metin Dumandağ, Semih Akgül, İbrahim Kamacı
+* Update home page - 1 days - 23/03/2019 17.00 - 24/03/2019 23.59 - - Aysu Sayın
+* Revise sequence diagrams - 3 days - 21/03/2019 17.00 - 24/03/2019 23.59 - - Metin Dumandağ, Semih Akgül, İbrahim Kamacı
 
 # Meeting #4
 * Create use case diagrams - 5 days - 07/03/2019 - 12/03/2019 -  - Burak Enes Çakıcı, Aysu Sayın, Hasan Yaman, Alkım Ece Toprak
