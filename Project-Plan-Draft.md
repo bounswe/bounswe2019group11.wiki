@@ -19,6 +19,11 @@ Name - Duration - Start - Finish - Predecessors - Resource Names
 * Revise sequence diagrams - 3 days - 21/03/2019 - 24/03/2019 - - Metin Dumandağ, Semih Akgül, İbrahim Kamacı
 
 # Meeting #4
+* Create use case diagrams - 5 days - 07/03/2019 - 12/03/2019 -  - Burak Enes Çakıcı, Aysu Sayın, Hasan Yaman, Alkım Ece Toprak
+* Create class diagram - 2 days - 12/03/2019 - 14/03/2019 - Predecessor: Create use case diagrams -  Alperen Değirmenci, Bekir Yıldırım - Cumhur Kılıç - Doğa Yüksel
+* Create sequence diagram - 3 days -14/03/2019 - 17/03/2019 - Predecessor: Create class diagram - Metin Dumandağ, Semih Akgül, İbrahim Kamacı
+* Create stories for persona 2 and 3 - 1 day - 16/03/2019 - 17/03/2019 -  -  Cumhur Kılıç
+* Add group photo to home page	- 1 day - 16/03/2019 - 17/03/2019 - -  Alperen Değirmenci
 # Meeting #3
 # Meeting #2
 # Meeting #1
