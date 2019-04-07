@@ -30,9 +30,17 @@ Name - Duration - Start - Finish - Predecessors - Resource Names
 * Share the agreed scenarios with team-mates via Whatsapp - 1 day - 28/02/2019 - 28/02/2019 - - Alkım Ece Toprak
 * Design mock up pages - 4 days - 28/02/2019 - 03/03/2019 - Predecessor: Create personas - Hasan Yaman, Aysu Sayın
 * Prepare a basic user persona and story and put it to wiki page - 3 days - 28/02/2019 - 02/03/2019 - - İbrahim Kamacı, Alperen Değirmenci, Alkım Ece Toprak
-* Prepare a trader user persona and story and put it to wiki page - 3days - 28/02/2019 - 02/03/2019 - - Cumhur Kılıç, Burak Enes Çakıcı, Bekir Yıldırım
-* Prepare a trader user persona and story and put it to wiki page - 3days - 28/02/2019 - 02/03/2019 - - Semih Akgül, Doğa Yüksel, Metin Dumandağ
+* Prepare a trader user persona and story and put it to wiki page - 3 days - 28/02/2019 - 02/03/2019 - - Cumhur Kılıç, Burak Enes Çakıcı, Bekir Yıldırım
+* Prepare a trader user persona and story and put it to wiki page - 3 days - 28/02/2019 - 02/03/2019 - - Semih Akgül, Doğa Yüksel, Metin Dumandağ
 * Open an issue that defining your work - 3days - 28/02/2019 - 02/03/2019 - - Everyone
 
 # Meeting #2
+*First draft of Requirements - 3 days - 21/02/2019 - 24/02/2019  - - -
+*System Requirements - 3 days - 21/02/2019 - 24/02/2019 -- Metin Dumandağ
+*Non-Functional Requirements - 3 days - 21/02/2019 - 24/02/2019 -- İbrahim Kamacı
+*User Requirements - 3 days - 21/02/2019 - 24/02/2019 -- Burak Enes Çakıcı, Bekir Yıldırım
+*Arrangement of Requirements - 3 days - 21/02/2019 - 24/02/2019 - Doğa Yüksel, Hasan Yaman 
+*Glossary - 2 days - 22/02/2019 - 24/02/2019 - Aysu Sayın, Cumhur Kılıç 
+
+
 # Meeting #1
