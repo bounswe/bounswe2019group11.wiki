@@ -3,6 +3,7 @@
 - [Git Research](https://github.com/bounswe/bounswe2019group11/wiki/Git-Research) 
 - [Communication Plan](https://github.com/bounswe/bounswe2019group11/wiki/Communication-Plan)
 - [Milestone Report](https://github.com/bounswe/bounswe2019group11/wiki/Milestone-Report)
+- [Project Plan Draft](https://github.com/bounswe/bounswe2019group11/wiki/Project-Plan-Draft)
 ### Traders Platform
 - [Requirements](https://github.com/bounswe/bounswe2019group11/wiki/Project-Requirements)
 - [Customer Meetings](https://github.com/bounswe/bounswe2019group11/wiki/Customer-Meetings) 
