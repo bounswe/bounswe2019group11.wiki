@@ -24,6 +24,15 @@ Name - Duration - Start - Finish - Predecessors - Resource Names
 * Create sequence diagram - 3 days -14/03/2019 - 17/03/2019 - Predecessor: Create class diagram - Metin Dumandağ, Semih Akgül, İbrahim Kamacı
 * Create stories for persona 2 and 3 - 1 day - 16/03/2019 - 17/03/2019 -  -  Cumhur Kılıç
 * Add group photo to home page	- 1 day - 16/03/2019 - 17/03/2019 - -  Alperen Değirmenci
+
 # Meeting #3
+* Fix requirements in the direction of meeting with the customer - 4 days - 28/02/2019 - 03/03/2019 - - Alkım Ece Toprak
+* Share the agreed scenarios with team-mates via Whatsapp - 1 day - 28/02/2019 - 28/02/2019 - - Alkım Ece Toprak
+* Design mock up pages - 4 days - 28/02/2019 - 03/03/2019 - Predecessor: Create personas - Hasan Yaman, Aysu Sayın
+* Prepare a basic user persona and story and put it to wiki page - 3 days - 28/02/2019 - 02/03/2019 - - İbrahim Kamacı, Alperen Değirmenci, Alkım Ece Toprak
+* Prepare a trader user persona and story and put it to wiki page - 3days - 28/02/2019 - 02/03/2019 - - Cumhur Kılıç, Burak Enes Çakıcı, Bekir Yıldırım
+* Prepare a trader user persona and story and put it to wiki page - 3days - 28/02/2019 - 02/03/2019 - - Semih Akgül, Doğa Yüksel, Metin Dumandağ
+* Open an issue that defining your work - 3days - 28/02/2019 - 02/03/2019 - - Everyone
+
 # Meeting #2
 # Meeting #1
