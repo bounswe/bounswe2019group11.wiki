@@ -5,6 +5,7 @@
 - [Milestone Report](https://github.com/bounswe/bounswe2019group11/wiki/Milestone-Report)
 - [Project Plan Draft](https://github.com/bounswe/bounswe2019group11/wiki/Project-Plan-Draft)
 - [Project Plan](https://github.com/bounswe/bounswe2019group11/wiki/Project-Plan)
+- [Git Guide For the Practice App](https://github.com/bounswe/bounswe2019group11/wiki/Git-Guide-For-the-Practice-App)
 ### Traders Platform
 - [Requirements](https://github.com/bounswe/bounswe2019group11/wiki/Project-Requirements)
 - [Customer Meetings](https://github.com/bounswe/bounswe2019group11/wiki/Customer-Meetings) 
