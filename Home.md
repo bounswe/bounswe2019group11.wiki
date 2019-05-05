@@ -18,6 +18,8 @@ You can find the project related information below.
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2019group11/wiki/Sequence-Diagrams)
 
 ### Meeting Notes
+- [Meeting #9 - 29.04.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%239---29.04.2019)
+- [Meeting #8 - 18.04.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%238---18.04.2019)
 - [Meeting #7 - 04.04.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%237---04.04.2019)
 - [Meeting #6 - 28.03.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%236-28.03.2019)
 - [Meeting #5 - 21.03.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%235-21.03.2019)
