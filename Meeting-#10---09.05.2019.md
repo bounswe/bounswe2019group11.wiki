@@ -1,5 +1,3 @@
-# Meeting #6 - 28.03.2019
-
 ## Agenda
 
 1. Discussing the milestone 2 assignment.
