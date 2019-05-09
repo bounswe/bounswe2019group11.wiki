@@ -41,4 +41,4 @@
 |1|Metin, Semih, Aysu, Alperen|Create the Exchange Rates API|5.5.2019 @23.00|
 |2|Bekir, Enes, Doğa|Create the Login/Register API|5.5.2019 @23.00|
 |3|Alkım, Hasan, İbrahim, Cumhur|Create the Exchange Rates API|5.5.2019 @23.00|
-|4|...|Deploy the AWS instance|5.5.2019 @23.59|
+|4|İbrahim|Deploy the AWS instance|5.5.2019 @23.59|
