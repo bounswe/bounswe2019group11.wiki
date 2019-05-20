@@ -40,10 +40,10 @@
 
 ||Person|Action|Deadline|
 |-|-|-|-|
-|1|Doğa|Adding Week 1 items to project plan|31.03.2019 @23.59|
-|2|Alperen, Alkım|Adding Week 2 items to project plan|31.03.2019 @23.59|
-|3|Bekir,Cumhur|Adding Week 3 items to project plan|31.03.2019 @23.59|
-|4|Hasan,Aysu|Adding Week 4 items to project plan|31.03.2019 @23.59|
-|5|Metin|Adding Week 5 items to project plan|31.03.2019 @23.59|
-|6|Enes|Adding Week 6 items to project plan|31.03.2019 @23.59|
-|7|İbrahim,Semih|Adding Week 7 and future items to project plan|31.03.2019 @23.59|
+|1|Doğa|Adding Week 1 items to project plan|07.04.2019 @23.59|
+|2|Alperen, Alkım|Adding Week 2 items to project plan|07.04.2019 @23.59|
+|3|Bekir,Cumhur|Adding Week 3 items to project plan|07.04.2019 @23.59|
+|4|Hasan,Aysu|Adding Week 4 items to project plan|07.04.2019 @23.59|
+|5|Metin|Adding Week 5 items to project plan|07.04.2019 @23.59|
+|6|Enes|Adding Week 6 items to project plan|07.04.2019 @23.59|
+|7|İbrahim,Semih|Adding Week 7 and future items to project plan|07.04.2019 @23.59|
