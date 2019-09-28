@@ -34,7 +34,7 @@
 3. We decided on frameworks and languages. Android group will use Java, Backend group will use Express.js, Node.js, and MongoDB, Frontend group will use React.
 4. We decided to ask questions about deployment choices to TA. We are wondering can we use any deployment platform we like?
 5. We decided to start implementing sign in and sign up pages.
-
+6. We found group name: "Papel"
 ## Action Items
 
 ||Person|Action|Deadline|
