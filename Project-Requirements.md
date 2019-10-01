@@ -186,12 +186,11 @@
 
 - ### 2.3. Security
     - **2.3.1.** The system should use https, so that the traffic between browser (or app) and the web server is encrypted.
-    - **2.3.2.** The system shall resist to unauthorized attempts at usage
-    - **2.3.3.** System should deny requests if excessive amount of requests has been made.
-        - **2.3.3.1.** Rate-Limit protocol will be provided by our hosting company.
-        - **2.3.3.2.** System accepts HTTP requests up to 1000.
-    - **2.3.4.** All passwords stored in the database must be hashed and encrypted by npm bcryptjs package.
-    - **2.3.5.** The system shall check that an authorization bearer token is present and correctly formed
+    - **2.3.2.** System should deny requests if excessive amount of requests has been made.
+        - **2.3.2.1.** Rate-Limit protocol will be provided by our hosting company.
+        - **2.3.2.2.** System accepts HTTP requests up to 1000.
+    - **2.3.3.** All passwords stored in the database must be hashed and encrypted by npm bcryptjs package.
+    - **2.3.4.** The system shall check that an authorization bearer token is present and correctly formed
 
 - ### 2.4. Annotations
     - **2.4.1.** The platform shall support W3C Web Annotation Data Model
