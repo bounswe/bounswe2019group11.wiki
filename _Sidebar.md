@@ -17,6 +17,7 @@
 ### 451 Meeting Notes
 - [Meeting #1 - 25.09.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%231---25.09.2019)
 - [Mobile Team Meeting #1 - 01.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Mobile-Team-Meeting-%231---01.10.2019)
+- [Frontend Team Meeting #2 - 01.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Frontend-Team-Meeting-%2308.10.2019)
 
 ### 352 Meeting Notes
 - [Meeting #10 - 09.05.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%2310---09.05.2019)
