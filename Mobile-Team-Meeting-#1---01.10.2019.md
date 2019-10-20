@@ -1,5 +1,6 @@
 # Meeting #1
-This is the minutes of sub-group meeting #1. 
+This is the meeting notes of Android sub-group meeting #1. 
+
 ## Agenda
 
 1. Division of tasks of Milestone 1.
