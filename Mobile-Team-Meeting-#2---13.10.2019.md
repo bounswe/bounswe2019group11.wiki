@@ -1,4 +1,5 @@
 # Meeting #2
+This is the meeting notes of Android sub-group meeting #2. 
 
 ## Agenda
 
