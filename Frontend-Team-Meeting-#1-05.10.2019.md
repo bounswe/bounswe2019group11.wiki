@@ -29,7 +29,7 @@ This is the minutes of sub-group meeting #1.
 2. We had decided to use ReactJS in previous meeting. In this meeting we decided to use Bootstrap and google maps api.
 3. Decided on how the web site will look like and theme. 
 4. Implemented simple pages for login and signup at first with the great contributions of Doğa Yüksel. 
-5. Assigned the possible upcoming tasks 
+5. Assigned the possible upcoming tasks.
 
 ## Action Items
 
