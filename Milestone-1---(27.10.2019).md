@@ -1,1 +1,0 @@
-[Milestone 1 pdf file](https://github.com/bounswe/bounswe2019group11/blob/master/deliverables/Group%2011%20Milestone%201%20Report.pdf)
