@@ -3,7 +3,7 @@
 - [Git Research](https://github.com/bounswe/bounswe2019group11/wiki/Git-Research) 
 - [Communication Plan](https://github.com/bounswe/bounswe2019group11/wiki/Communication-Plan)
 - [352 Milestone Report](https://github.com/bounswe/bounswe2019group11/wiki/Milestone-Report)
-- [451 Milestone Report](https://github.com/bounswe/bounswe2019group11/wiki/Milestone-1---(27.10.2019))
+- [451 Milestone Report](https://github.com/bounswe/bounswe2019group11/wiki/451-Milestones)
 - [Project Plan Draft](https://github.com/bounswe/bounswe2019group11/wiki/Project-Plan-Draft)
 - [Project Plan](https://github.com/bounswe/bounswe2019group11/wiki/Project-Plan)
 - [Git Guide For the Practice App](https://github.com/bounswe/bounswe2019group11/wiki/Git-Guide-For-the-Practice-App)
