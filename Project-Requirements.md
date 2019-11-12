@@ -68,12 +68,12 @@
             - **1.1.1.6.1.** Users shall have a **Profit/Loss** section which is private to the user.
 
         - ##### 1.1.1.7. Article Requirements
-            - **1.1.1.7.1.** - Users shall be able to share their ideas as articles.
-            - **1.1.1.7.2.** - Users shall be able to comment on the articles.
-            - **1.1.1.7.3.** - Users shall be able to rate the articles.
-            - **1.1.1.7.4.** - Articles shall be able to be seen by other users.
-            - **1.1.1.7.5.** - Comments shall be able to be seen by other users.
-            - **1.1.1.7.6.** - Article scorings shall be able to be seen by other users.
+            - **1.1.1.7.1.** Users shall be able to share their ideas as articles.
+            - **1.1.1.7.2.** Users shall be able to comment on the articles.
+            - **1.1.1.7.3.** Users shall be able to rate the articles.
+            - **1.1.1.7.4.** Articles shall be able to be seen by other users.
+            - **1.1.1.7.5.** Comments shall be able to be seen by other users.
+            - **1.1.1.7.6.** Article scorings shall be able to be seen by other users.
 
         - ##### 1.1.1.8. Alert Requirements
             - **1.1.1.8.1.** Users shall be able to set alerts for trading equipments.
@@ -84,10 +84,10 @@
             - **1.1.1.9.2.** User's prediction success rate shall be available on their profile.
 
         - ##### 1.1.1.10. Searching Requirements
-            - **1.1.1.10.1.** - Users shall be able to search for other users.
-            - **1.1.1.10.2.** - Users shall be able to search for other users by location.
-            - **1.1.1.10.3.** - Users shall be able to search for trading equipments.
-            - **1.1.1.10.4.** - Users shall be able to search for events.
+            - **1.1.1.10.1.** Users shall be able to search for other users.
+            - **1.1.1.10.2.** Users shall be able to search for other users by location.
+            - **1.1.1.10.3.** Users shall be able to search for trading equipments.
+            - **1.1.1.10.4.** Users shall be able to search for events.
 
         - ##### 1.1.1.11. Social Requirements
             - **1.1.1.11.1.** Users shall be able send follow requests to other users.
@@ -116,7 +116,7 @@
         - **1.2.1.1.** System shall allow semantic search. System shall also display the users, trading equipments and articles that have semantic relationship with the search tags in the search results.
 
     - #### 1.2.2. Events Requirements
-        - **1.2.2.1.** Events shall have different significance levels. (e.g., one star, two stars, three stars)
+        - **1.2.2.1.** Events shall have different significance levels. (i.e. one star, two stars, three stars)
         - **1.2.2.2.** Events shall be filtered by significance levels and country base.
 
     - #### 1.2.3. Investments Requirements
