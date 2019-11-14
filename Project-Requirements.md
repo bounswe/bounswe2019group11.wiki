@@ -7,9 +7,9 @@
 
 **Economic Event:** Events that have an effect on trading equipments such as Interest Rate Decision in Turkey.
 
-**Investment:** An asset or item acquired with the goal of generating income or appreciation.
-
 **Guest:** A person who is not signed-in.
+
+**Investment:** An asset or item acquired with the goal of generating income or appreciation.
 
 **Moving average:** a succession of averages derived from successive segments of a series of values.
 
@@ -20,6 +20,8 @@
 **Profit/Loss:** the difference between the amount earned and the amount spent in buying, operating, or producing any trading equipment.
 
 **Recommendation System:** An information filtering system that uses a collaborative filtering to present information on items and products that are likely to be of interest to the user.
+
+**Registration :** Signing up to Papel.xyz.
 
 **Semantic search:** A data searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for search.
 
@@ -42,9 +44,9 @@
     - #### 1.1.1. Common User Requirements
 
         - ##### 1.1.1.1. Sign Up Requirements
-            - **1.1.1.1.1.** Users shall be able to sign up to the platform providing necessary information, i.e. name, surname, e-mail address and location.
+            - **1.1.1.1.1.** Guest users shall be able to sign up to the platform providing necessary information, i.e. Name, surname, e-mail address and location. Also IBAN and Turkish Identification Number(TC).
             - **1.1.1.1.2.** Users shall be able to provide their location information via Google Maps.
-            - **1.1.1.1.3.** Users shall be able validate their e-mail addresses.
+            - **1.1.1.1.3.** Users shall be able to validate their e-mail addresses by visiting the link that is sent to their e-mail address. 
 
         - ##### 1.1.1.2. Sign In Requirements
             - **1.1.1.2.1** Users shall be able to sign in with their e-mail address and password.
