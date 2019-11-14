@@ -22,7 +22,7 @@
 - [Mobile Team Meeting #2 - 13.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Mobile-Team-Meeting-%232---13.10.2019)
 #### Frontend
 - [Frontend Team Meeting #1 - 05.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Frontend-Team-Meeting-%231-05.10.2019)
-- [Frontend Team Meeting #2 - 08.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Frontend-Team-Meeting-%2308.10.2019)
+- [Frontend Team Meeting #2 - 08.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Frontend-Team-Meeting%232-08.10.2019)
 
 ### 352 Meeting Notes
 - [Meeting #10 - 09.05.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%2310---09.05.2019)
