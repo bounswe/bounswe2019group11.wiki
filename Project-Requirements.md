@@ -53,24 +53,30 @@
             - **1.1.1.1.1.** Guest users shall be able to sign up to the platform providing necessary information, i.e. Name, surname, e-mail address and location. Also IBAN and Turkish Identification Number(TC) to sign in as trading user.
             - **1.1.1.1.2.** Guest users shall be able to provide their location information via Google Maps.
             - **1.1.1.1.3.** After guest users completing the processes 1.1.1.1.1 and 1.1.1.1.2 they shall be able to validate their e-mail addresses by visiting the link that is sent to their e-mail address. 
+            - **1.1.1.1.4.** Guest users shall be able to sign up to the platform using their Google account. Location shall be given by the user after signing up. Also IBAN and Turkish Identification Number(TC) to sign in as trading user.
+            - **1.1.1.1.5.** Traders are required to provide an ID number and an IBAN while signing up.
 
         - ##### 1.1.1.2. Sign In Requirements
-            - **1.1.1.2.1** Registered users shall be able to sign in with their e-mail address and password.
-            - **1.1.1.2.2** Registered users should be able to sign in with their Google account.
+            - **1.1.1.2.1.** Registered users shall be able to sign in with their e-mail address and password.
+            - **1.1.1.2.2.** Registered users should be able to sign in with their Google account.
 
         - ##### 1.1.1.3. Profile Requirements
             - **1.1.1.3.1.** Registered users profiles shall be either public or private to the other registered users.
-            - **1.1.1.3.2.** Registered users shall be follow the registered users having private profiles to see contents in a  profile.
+            - **1.1.1.3.2.** Registered users shall follow the registered users having private profiles to see private contents in a profile.
+            - **1.1.1.3.3.** Name, surname, location, prediction success rate and profile biography shall be public to every registered user and guest.
 
         - ##### 1.1.1.4. Portfolio Requirements
             - **1.1.1.4.1.** Users shall have at least one portfolio.
-            - **1.1.1.4.2.** Users shall be able to create, rename and delete portfolios.
-            - **1.1.1.4.3.** Users shall be able to share their portfolio in their profile page and follow other shared portfolios.
-            - **1.1.1.4.4.** Users shall be able to add trading equipments to their portfolio.
+            - **1.1.1.4.2.** Users shall be able to create portfolios.
+            - **1.1.1.4.3.** Users shall be able to rename portfolios.
+            - **1.1.1.4.4.** Users shall be able to delete portfolios.
+            - **1.1.1.4.5.** Users shall have private and public portfolios and be able to share their public portfolio in their profile page and follow other shared portfolios.
+            - **1.1.1.4.6.** Users shall be able to add trading equipments to their portfolio.
+            - **1.1.1.4.7.** Users shall be able to remove trading equipments from their portfolio.
 
         - ##### 1.1.1.5. User Specific Events Requirements
-            - **1.1.1.5.1.** Users shall be able to have an **Events** section. In this section, users can chase economic events with different significance levels.
-            - **1.1.1.5.2.** Users should be able to filter economic events by considering their significance level and country base.
+            - **1.1.1.5.1.** Users shall be able to have an **Events** section. In this section, users can chase economic events with different significance levels from 1 to 3.
+            - **1.1.1.5.2.** Users should be able to filter economic events by considering their significance level, date and country base.
 
         - ##### 1.1.1.6. Profit/Loss Requirements
             - **1.1.1.6.1.** Users shall have a **Profit/Loss** section which is private to the user.
@@ -87,8 +93,9 @@
             - **1.1.1.8.1.** Registered users shall be able to set alerts for trading equipments.
             - **1.1.1.8.2.** Registered users shall be able to set alerts for events.
         - ##### 1.1.1.9. Prediction Requirements
-            - **1.1.1.9.1.** Registered users shall be able to make predictions about the trading equipments.
-            - **1.1.1.9.2.** Registered user's prediction success rate shall be available on their profile.
+            - **1.1.1.9.1.** Predictions shall be in the form of multiple choice question with two options: value will decrease and increase.
+            - **1.1.1.9.2.** Registered users shall be able to make predictions about the trading equipments. 
+            - **1.1.1.9.3.** Registered user's prediction success rate for all trading equipments shall be available on their profile.
 
         - ##### 1.1.1.10. Searching Requirements
             - **1.1.1.10.1.** Registered users shall be able to search for other users.
@@ -98,7 +105,7 @@
 
         - ##### 1.1.1.11. Social Requirements
             - **1.1.1.11.1.** Registered users shall be able send follow requests to other users.
-            - **1.1.1.11.2.** Registered users shall be able accept or decline follow requests.
+            - **1.1.1.11.2.** Registered users with private profiles shall be able accept or decline follow requests.
             - **1.1.1.11.3.** Registered users shall be able follow trading equipments.
             - **1.1.1.11.4.** Registered users shall be able comment on trading equipments.
 
@@ -106,10 +113,9 @@
         - **1.1.2.1.** Basic users shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
 
     - #### 1.1.3. Trader User Requirements
-        - **1.1.3.1.** Traders are required to provide an ID number and an IBAN while signing up.
-        - **1.1.3.2.** Traders shall be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
-        - **1.1.3.3.** Traders shall be able to trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
-        - **1.1.3.4.** Traders shall have a **My Investments** section.
+        - **1.1.3.1.** Traders shall be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
+        - **1.1.3.2.** Traders shall be able to trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
+        - **1.1.3.3.** Traders shall have a **My Investments** section.
 
     - #### 1.1.4. Guest Requirements
         - **1.1.4.1.** Guests shall be able to view prices of trading equipments, user comments,articles and events.
@@ -174,7 +180,7 @@
         - **1.2.5.1.** System shall be able to notify the users in accordance to their alerts.
 
     - #### 1.2.6. Recommendation Requirements
-        - **1.2.6.1.** System should recommend articles or trading equipments to the users based on their histories.
+        - **1.2.6.1.** System should recommend articles or trading equipments to the users based on their reading and search histories.
 
 ## 2. Non-functional Requirements
 
@@ -201,10 +207,10 @@
 
 - ### 2.4. Annotations
     - **2.4.1.** The platform shall support W3C Web Annotation Data Model
-    - **2.4.2.** Web Annotation Protocol shall be followed to store annotations.
+    - **2.4.2.** W3C Web Annotation Protocol shall be followed to store annotations.
 
 - ### 2.5. Portability
-     - **2.5.1.** The application shall be compatible with various Android devices and web browsers that supports Javascrit ES6.
+     - **2.5.1.** The application shall be compatible with devices with Android version greater than 7.0 and web browsers that supports Javascrit ES6.
 
 - ### 2.6. Capacity
      - **2.6.1.** The system must meet the agreed capacity requirements.
