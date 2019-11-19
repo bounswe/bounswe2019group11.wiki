@@ -34,9 +34,22 @@ You can find the project related information below.
 
 [Communication Plan](https://github.com/bounswe/bounswe2019group11/wiki/Communication-Plan)
 
-#### Meeting Notes
+#### CMPE451 Meeting Notes
+
 - [Meeting #1 - 25.09.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%231---25.09.2019)
 - [Mobile Team Meeting #1 - 01.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Mobile-Team-Meeting-%231---01.10.2019)
 - [Mobile Team Meeting #2 - 13.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Mobile-Team-Meeting-%232---13.10.2019)
 - [Frontend Team Meeting #1 - 05.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Frontend-Team-Meeting-%231-05.10.2019)
 - [Frontend Team Meeting #2 - 08.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Frontend-Team-Meeting%232-08.10.2019)
+
+### CMPE352 Meeting Notes	
+- [Meeting #10 - 09.05.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%2310---09.05.2019)	
+- [Meeting #9 - 29.04.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%239---29.04.2019)	
+- [Meeting #8 - 18.04.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%238---18.04.2019)	
+- [Meeting #7 - 04.04.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%237---04.04.2019)	
+- [Meeting #6 - 28.03.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%236-28.03.2019)	
+- [Meeting #5 - 21.03.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%235-21.03.2019)	
+- [Meeting #4 - 07.03.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%234-07.03.2019)	
+- [Meeting #3 - 28.02.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%233-28.02.2019)	
+- [Meeting #2 - 21.02.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%232-21.02.2019)	
+- [Meeting #1 - 13.02.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%231---13.02.2019)
