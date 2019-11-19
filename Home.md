@@ -20,5 +20,23 @@ You can find the project related information below.
 - [Class Diagram](https://github.com/bounswe/bounswe2019group11/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2019group11/wiki/Sequence-Diagrams)
 
+### Additional Reports and Researches
+- [Repository Research](https://github.com/bounswe/bounswe2019group11/wiki/Repository-Research)
+- [Git Research](https://github.com/bounswe/bounswe2019group11/wiki/Git-Research)
+- [Communication Plan](https://github.com/bounswe/bounswe2019group11/wiki/Communication-Plan)
+- [352 Milestone Reports](https://github.com/bounswe/bounswe2019group11/wiki/352-Milestone-Reports)
+- [451 Milestone Reports](https://github.com/bounswe/bounswe2019group11/wiki/451-Milestone-Reports)
+- [Project Plan Draft](https://github.com/bounswe/bounswe2019group11/wiki/Project-Plan-Draft)
+- [Project Plan](https://github.com/bounswe/bounswe2019group11/wiki/Project-Plan)
+- [Git Guide For the Practice App](https://github.com/bounswe/bounswe2019group11/wiki/Git-Guide-For-the-Practice-App)
+
+### Communication Plan and Meeting Notes
 
 [Communication Plan](https://github.com/bounswe/bounswe2019group11/wiki/Communication-Plan)
+
+#### Meeting Notes
+- [Meeting #1 - 25.09.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%231---25.09.2019)
+- [Mobile Team Meeting #1 - 01.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Mobile-Team-Meeting-%231---01.10.2019)
+- [Mobile Team Meeting #2 - 13.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Mobile-Team-Meeting-%232---13.10.2019)
+- [Frontend Team Meeting #1 - 05.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Frontend-Team-Meeting-%231-05.10.2019)
+- [Frontend Team Meeting #2 - 08.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Frontend-Team-Meeting%232-08.10.2019)
