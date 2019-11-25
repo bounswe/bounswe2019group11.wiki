@@ -82,9 +82,9 @@
             - **1.1.1.6.1.** Users shall have a **Profit/Loss** section which is private to the user.
 
         - ##### 1.1.1.7. Article Requirements
-            - **1.1.1.7.1.** Users shall be able to share their ideas as articles.
-            - **1.1.1.7.2.** Users shall be able to comment on the articles.
-            - **1.1.1.7.3.** Users shall be able to like or dislike the articles.
+            - **1.1.1.7.1.** Registered users shall be able to share their ideas as articles.
+            - **1.1.1.7.2.** Registered users shall be able to comment on the articles.
+            - **1.1.1.7.3.** Registered users shall be able to like or dislike the articles.
             - **1.1.1.7.4.** All articles reagardles of author's privacy shall be able to be seen by other users.
             - **1.1.1.7.5.** All comments reagardles of author's privacy shall be able to be seen by other users.
             - **1.1.1.7.6.** All article scorings reagardles of author's privacy shall be able to be seen by other users.
