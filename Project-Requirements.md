@@ -129,7 +129,7 @@
         - **1.2.1.1.** System shall allow semantic search. System shall also display the users, trading equipments and articles that have semantic relationship with the search tags in the search results.
 
     - #### 1.2.2. Events Requirements
-        - **1.2.2.1.** Events shall have different significance levels from 0 stars to 5 stars. 
+        - **1.2.2.1.** Events shall have different significance levels from 0 stars to 3 stars. 
         - **1.2.2.2.** Events shall be filtered by date, significance levels and country base.
 
     - #### 1.2.3. Investments Requirements
