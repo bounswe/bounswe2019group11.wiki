@@ -210,7 +210,7 @@
     - **2.4.2.** W3C Web Annotation Protocol shall be followed to store annotations.
 
 - ### 2.5. Portability
-     - **2.5.1.** The application shall be compatible with devices with Android version greater than 7.0 and web browsers that supports Javascrit ES6.
+     - **2.5.1.** The application shall be compatible with devices with Android version greater than 7.0 and web browsers that supports Javascript ES6.
 
 - ### 2.6. Capacity
      - **2.6.1.** The system must meet the agreed capacity requirements.
