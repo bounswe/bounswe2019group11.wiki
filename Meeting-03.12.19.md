@@ -49,7 +49,7 @@
 |1|Alkım|Investments backend will be improved|8.12.19|
 |2|Metin|Notifications endpoint will be added|8.12.19|
 |3|Metin|Stocks backend|8.12.19|
-|4|Semih|Currency graphs|8.12.19|
+|4|Semih|Currency graphs|10.12.19|
 |5|Enes|Dynamic homepage data|8.12.19|
 
 
