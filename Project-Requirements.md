@@ -88,7 +88,7 @@
             - **1.1.1.7.4.** All articles reagardles of author's privacy shall be able to be seen by other users.
             - **1.1.1.7.5.** All comments reagardles of author's privacy shall be able to be seen by other users.
             - **1.1.1.7.6.** All article scorings reagardles of author's privacy shall be able to be seen by other users.
-            - **1.1.1.7.7.** Articles can only contain text.
+            - **1.1.1.7.7.** Articles shall be able to optionally contain image on top of the text part.
         - ##### 1.1.1.8. Alert Requirements
             - **1.1.1.8.1.** Registered users shall be able to set alerts for trading equipments.
             - **1.1.1.8.2.** Registered users shall be able to set alerts for events.
