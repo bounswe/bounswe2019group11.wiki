@@ -19,7 +19,7 @@
 - [Meeting #1 - 25.09.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%231---25.09.2019)
 - [Meeting #2 - 24.11.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-%232---26.11.2019)
 - [Meeting #3 - 03.12.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-03.12.19)
-- [Meeting #3 - 23.12.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-23.12.19)
+- [Meeting #4 - 23.12.2019](https://github.com/bounswe/bounswe2019group11/wiki/Meeting-23.12.19)
 #### Mobile
 - [Mobile Team Meeting #1 - 01.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Mobile-Team-Meeting-%231---01.10.2019)
 - [Mobile Team Meeting #2 - 13.10.2019](https://github.com/bounswe/bounswe2019group11/wiki/Mobile-Team-Meeting-%232---13.10.2019)
