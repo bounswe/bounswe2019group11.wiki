@@ -1,7 +1,7 @@
 #  Welcome Papel.xyz wiki!
 
 
-![group 11](https://user-images.githubusercontent.com/32493039/68684392-74fada00-0579-11ea-8004-072acc80b8a7.jpeg)
+![group 11](https://camo.githubusercontent.com/5348b2907ae4210a602545c37d20a50728476081/68747470733a2f2f692e6962622e636f2f316642764d586b2f494d472d333235302e6a7067)
 
 
 Hello and welcome to our GitHub Wiki Page.
